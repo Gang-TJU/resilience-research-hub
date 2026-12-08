@@ -267,6 +267,42 @@
       "matched_phrases": []
     },
     {
+      "id": "c5ee043992f84fb7c0282902",
+      "type": "文献",
+      "source": "Hydrology and Earth System Sciences",
+      "title": "National-scale autocalibration of a physically-based hydrological model and evaluation of discharge and groundwater across 698 UK catchments",
+      "url": "https://doi.org/10.5194/hess-30-7651-2026",
+      "date": "2026-12-08",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "metadata": {
+        "doi": "10.5194/hess-30-7651-2026",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-08",
+        "issue_date": null,
+        "reported_date": "2026-12-08",
+        "future_date": false,
+        "authors": [
+          "Eleyna L. McGrady",
+          "Stephen J. Birkinshaw",
+          "Elizabeth Lewis",
+          "Ben A. Smith",
+          "Claire L. Walsh",
+          "Geoff Darch",
+          "Jeremy Dearlove"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "c407000b75c92247e1c2e71a",
       "type": "文献",
       "source": "Journal of Environmental Management",
@@ -375,6 +411,43 @@
       "matched_phrases": []
     },
     {
+      "id": "b4ad98f56fa54ca0dc3002c4",
+      "type": "文献",
+      "source": "Earth System Science Data",
+      "title": "ChinaTidalVSC: a 10 m wall-to-wall dataset of vegetation structural complexity in China's tidal wetlands derived from LiDAR-based relative entropy and AlphaEarth Foundation data",
+      "url": "https://doi.org/10.5194/essd-18-9407-2026",
+      "date": "2026-12-08",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "metadata": {
+        "doi": "10.5194/essd-18-9407-2026",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-08",
+        "issue_date": null,
+        "reported_date": "2026-12-08",
+        "future_date": false,
+        "authors": [
+          "Guanpu Qi",
+          "Jiawei Wei",
+          "Zaizhou Xin",
+          "Longcheng Yao",
+          "Huilan Yuan",
+          "Ming Nie",
+          "Bo Li",
+          "Xiong Chen"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "b360ebbde06ef3dd70dc4fd3",
       "type": "文献",
       "source": "PNAS",
@@ -458,6 +531,38 @@
       "metadata": {
         "url_date_hint": "2026-12-07",
         "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "a3ba42948bd096be7b0cf0e2",
+      "type": "文献",
+      "source": "Environmental Research Letters",
+      "title": "Policy Stringency Is Not Infrastructure: Policy-to-Infrastructure Translation and the Realism of Renewable Electricity Futures",
+      "url": "https://doi.org/10.1088/1748-9326/aecaeb",
+      "date": "2026-12-07",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "metadata": {
+        "doi": "10.1088/1748-9326/aecaeb",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-07",
+        "issue_date": null,
+        "reported_date": "2026-12-07",
+        "future_date": false,
+        "authors": [
+          "Avri Eitan",
+          "Ben Hellerstein"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://iopscience.iop.org/info/page/text-and-data-mining"
+        ]
       },
       "relevance": 25,
       "matched_phrases": []
@@ -576,6 +681,38 @@
       "matched_phrases": []
     },
     {
+      "id": "4f02947afa407b83af535c98",
+      "type": "文献",
+      "source": "Nature Communications",
+      "title": "Climate-impact science still has an internal-variability blind spot",
+      "url": "https://doi.org/10.1038/s41467-026-80535-3",
+      "date": "2026-12-08",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "metadata": {
+        "doi": "10.1038/s41467-026-80535-3",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-08",
+        "issue_date": null,
+        "reported_date": "2026-12-08",
+        "future_date": false,
+        "authors": [
+          "Benjamin Poschlod",
+          "Simon Michael Papalexiou"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "4e622aedcf68606bf4949a96",
       "type": "文献",
       "source": "Nature Communications",
@@ -639,6 +776,83 @@
         ],
         "license_urls": [
           "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "39c2722c5b277642b0900796",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Dynamic soil structure and hydraulic properties under contrasting agricultural management: A process-based modeling approach",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.136944",
+      "date": "2026-12",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.136944",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Daria Vdovenko",
+          "Frederic Leuther",
+          "Nicholas Jarvis",
+          "Efstathios Diamantopoulos"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "35e1f1e039756f8b597ee070",
+      "type": "文献",
+      "source": "Environmental Research Letters",
+      "title": "Communicating links between extreme weather events and climate change: A scoping review",
+      "url": "https://doi.org/10.1088/1748-9326/aecaec",
+      "date": "2026-12-07",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "metadata": {
+        "doi": "10.1088/1748-9326/aecaec",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-07",
+        "issue_date": null,
+        "reported_date": "2026-12-07",
+        "future_date": false,
+        "authors": [
+          "Joshua Ettinger",
+          "Julia Fine",
+          "Yuan Yue",
+          "Nicholas Badullovich",
+          "Susan Hassol",
+          "Jennifer R Marlon",
+          "Matthew H Goldberg",
+          "Bernadette Woods Placky"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://iopscience.iop.org/info/page/text-and-data-mining"
         ]
       },
       "relevance": 25,
@@ -45243,9 +45457,9 @@
       "id": "3423b6c5fd72730ff210de3a",
       "type": "文献",
       "source": "Environmental Research Letters",
-      "title": "Enhanced coupling between the North Atlantic oscillation and Pacific-North American patterns in a warmer climate",
+      "title": "Enhanced coupling between the North Atlantic Oscillation and Pacific–North American patterns in a warmer climate",
       "url": "https://doi.org/10.1088/1748-9326/aec281",
-      "date": "2026-11-16",
+      "date": "2026-12-08",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -45255,9 +45469,9 @@
         "doi": "10.1088/1748-9326/aec281",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-16",
-        "issue_date": null,
-        "reported_date": "2026-11-16",
+        "online_date": "2026-12-08",
+        "issue_date": "2026-12-14",
+        "reported_date": "2026-12-08",
         "future_date": false,
         "authors": [
           "Qi Tian",
@@ -45269,7 +45483,9 @@
         ],
         "license_urls": [
           "https://creativecommons.org/licenses/by/4.0/",
-          "https://iopscience.iop.org/info/page/text-and-data-mining"
+          "https://iopscience.iop.org/info/page/text-and-data-mining",
+          "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/",
+          "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/"
         ]
       },
       "relevance": 25,
@@ -55828,17 +56044,311 @@
         }
       ],
       "new": 20
+    },
+    {
+      "date": "2026-12-08",
+      "checked_at": "2026-12-08T07:07:25+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 25,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 4,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 11,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 147,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 138,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 15,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 43,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 29,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 103,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 23,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 24,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 33,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 13,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 22,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 58,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 37,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 9,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 62,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 27,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 45,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 6
     }
   ],
   "latest": {
     "date": "2026-12-08",
-    "checked_at": "2026-12-07T23:11:44+00:00",
+    "checked_at": "2026-12-08T07:07:25+00:00",
     "sources": [
       {
         "source": "Nature",
         "status": "ok",
         "matched": 25,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -55866,7 +56376,7 @@
         "source": "Nature Climate Change",
         "status": "ok",
         "matched": 9,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -55886,22 +56396,22 @@
       {
         "source": "Journal of Hydrology",
         "status": "ok",
-        "matched": 137,
-        "new": 3,
+        "matched": 138,
+        "new": 1,
         "note": ""
       },
       {
         "source": "Hydrology and Earth System Sciences",
         "status": "ok",
-        "matched": 14,
+        "matched": 15,
         "new": 1,
         "note": ""
       },
       {
         "source": "Environmental Research Letters",
         "status": "ok",
-        "matched": 41,
-        "new": 0,
+        "matched": 43,
+        "new": 2,
         "note": ""
       },
       {
@@ -55915,7 +56425,7 @@
         "source": "Journal of Environmental Management",
         "status": "ok",
         "matched": 103,
-        "new": 3,
+        "new": 0,
         "note": ""
       },
       {
@@ -55935,8 +56445,8 @@
       {
         "source": "Nature Communications",
         "status": "ok",
-        "matched": 32,
-        "new": 3,
+        "matched": 33,
+        "new": 1,
         "note": ""
       },
       {
@@ -55950,7 +56460,7 @@
         "source": "PNAS",
         "status": "ok",
         "matched": 22,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -55963,8 +56473,8 @@
       {
         "source": "Environmental Science & Technology",
         "status": "ok",
-        "matched": 38,
-        "new": 1,
+        "matched": 37,
+        "new": 0,
         "note": ""
       },
       {
@@ -55977,7 +56487,7 @@
       {
         "source": "Earth System Science Data",
         "status": "ok",
-        "matched": 8,
+        "matched": 9,
         "new": 1,
         "note": ""
       },
@@ -55991,7 +56501,7 @@
       {
         "source": "Natural Hazards",
         "status": "ok",
-        "matched": 29,
+        "matched": 27,
         "new": 0,
         "note": ""
       },
@@ -56013,7 +56523,7 @@
         "source": "生态环境部新闻发布",
         "status": "ok",
         "matched": 45,
-        "new": 3,
+        "new": 0,
         "note": ""
       },
       {
@@ -56122,7 +56632,7 @@
         "note": ""
       }
     ],
-    "new": 20
+    "new": 6
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
