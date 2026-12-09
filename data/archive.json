@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "id": "c0cdcdd2b636dae115883278",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Community-based adaptation under constraint: A systematic review of governance, participation and climate action in Iran",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131549",
+      "date": "2027-01",
+      "topics": [
+        "城市生态与气候健康",
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131549",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Aida E. Seilabi",
+          "S. Jeff Birchall"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "http://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
       "id": "273fd36df3e46d6cda171996",
       "type": "文献",
       "source": "Journal of Environmental Management",
@@ -79,6 +113,44 @@
       "matched_phrases": []
     },
     {
+      "id": "fd32d6117649b3d57d1f3ca6",
+      "type": "文献",
+      "source": "Natural Hazards",
+      "title": "Extreme rainfall and the amplification of disaster risk: the February 2026 landslide disaster in Juiz de Fora, Brazil",
+      "url": "https://doi.org/10.1007/s11069-026-08552-5",
+      "date": "2026-12-09",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1007/s11069-026-08552-5",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-09",
+        "issue_date": "2027-01",
+        "reported_date": "2026-12-09",
+        "future_date": false,
+        "authors": [
+          "Jose A. Marengo",
+          "Irasema Alcántara-Ayala",
+          "Pedro I. M. Camarinha",
+          "Giovanni Dolif",
+          "Ana P. Cunha",
+          "Luz A. Cuartas",
+          "Marcelo E. Seluchi",
+          "Rodrigo A. Stabile"
+        ],
+        "license_urls": [
+          "https://www.springernature.com/gp/researchers/text-and-data-mining",
+          "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "f9757643a129e88880d742bf",
       "type": "新闻",
       "source": "生态环境部新闻发布",
@@ -133,6 +205,39 @@
       "matched_phrases": []
     },
     {
+      "id": "eb3389b8b51ef1f14fb88272",
+      "type": "文献",
+      "source": "Natural Hazards",
+      "title": "A data-driven risk predictive model based on SHAP-IQ for multiple criteria sorting with interacting criteria",
+      "url": "https://doi.org/10.1007/s11069-026-08538-3",
+      "date": "2026-12-09",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1007/s11069-026-08538-3",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-09",
+        "issue_date": "2027-01",
+        "reported_date": "2026-12-09",
+        "future_date": false,
+        "authors": [
+          "Mei Cai",
+          "Yaqian Zhang",
+          "Hao Chen"
+        ],
+        "license_urls": [
+          "https://www.springernature.com/gp/researchers/text-and-data-mining",
+          "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "e3dcae9bc4b972bcccf16d26",
       "type": "文献",
       "source": "Journal of Hydrology",
@@ -161,6 +266,45 @@
           "Zifa Wang",
           "Ruiying Zhao",
           "Yi An"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "da22a70372a3fdcecd7b3a11",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Whole-region comprehensive land consolidation and farmers’ satisfaction with production, living, and ecological spaces: Evidence from six pilot localities in China",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131516",
+      "date": "2027-01",
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131516",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Heng Wang",
+          "Xiya Wang",
+          "Chen Liang",
+          "Yang Zhou"
         ],
         "license_urls": [
           "https://www.elsevier.com/tdm/userlicense/1.0/",
@@ -239,6 +383,97 @@
       "matched_phrases": []
     },
     {
+      "id": "b23d8ec341fa94b8fa2ef466",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "2026年12月9日生态环境部关于渤中34—9／垦利3—2／垦利10—1／垦利10—2油田调整井项目生态环境影响评价文件拟进行审查公示",
+      "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/gsq/202612/t20261209_1189057.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "url_date_hint": "2026-12-09",
+        "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "b13de1b9023271ef05ab458c",
+      "type": "文献",
+      "source": "Natural Hazards",
+      "title": "Multi-dimensional coastal flood risk assessment in the eastern Mediterranean coast of Andalusia (Spain) throughout the 21st century",
+      "url": "https://doi.org/10.1007/s11069-026-08516-9",
+      "date": "2026-12-09",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1007/s11069-026-08516-9",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-09",
+        "issue_date": "2027-01",
+        "reported_date": "2026-12-09",
+        "future_date": false,
+        "authors": [
+          "Marcus Santana",
+          "Pedro Otiñar",
+          "Manuel Cobos",
+          "Asunción Baquerizo"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "aa5cecb84ad022335e1334ee",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Pressure–conservation importance overlap and differentiated wetland management under land-use scenarios: Zhalong Nature Reserve, China",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131523",
+      "date": "2027-01",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131523",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Jia Liu",
+          "Jiaqi Zhuang",
+          "Yaoxin Ge"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "9e183c21327e9c8bdc6f5577",
       "type": "文献",
       "source": "PNAS",
@@ -267,6 +502,141 @@
         ],
         "license_urls": [
           "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "6245534808202a3678ca4940",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A large-scale dataset of AI risk incidents from multilingual news with event alignment and multidimensional annotations",
+      "url": "https://doi.org/10.1038/s41597-026-08992-5",
+      "date": "2026-12-09",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08992-5",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-09",
+        "issue_date": null,
+        "reported_date": "2026-12-09",
+        "future_date": false,
+        "authors": [
+          "Leihan Zhang",
+          "Weicheng Ye",
+          "Xianlong Ma",
+          "Haochuan Liu",
+          "Yang Li",
+          "Qianyu Zhang",
+          "Jinliang Chen",
+          "Qiang Yan"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "616a4da59b21a31fd05a22ff",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "生态环境部（国家核安全局）关于山西冠力法兰股份有限公司等2家单位民用核安全设备许可证审批情况的公示",
+      "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/gsq/202612/t20261208_1189003.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "url_date_hint": "2026-12-08",
+        "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "49299653d396df1794520794",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Quantifying groundwater chloride contributions in a mixed land use setting: insights from the Credit River watershed, Canada",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.136983",
+      "date": "2026-12",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.136983",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Ceilidh Mackie",
+          "Jana Levison",
+          "James W. Roy"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "479b1ef983d4d92607a7a8e7",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Investigating the role of subsurface transfer pathway in watershed phosphorus export and implications for management practices",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.136931",
+      "date": "2026-12",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.136931",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Yipei Wen",
+          "Wanxin Liu",
+          "Yiqing Song",
+          "Shaohua Chen",
+          "Lina Tang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
         ]
       },
       "relevance": 25,
@@ -309,6 +679,117 @@
           "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/",
           "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/",
           "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "1d56a88a505c01ae7b2105ad",
+      "type": "文献",
+      "source": "Natural Hazards",
+      "title": "The impact of multidimensional flood damage on household recovery time: a study in the flood risk zones of Colombo, Sri Lanka",
+      "url": "https://doi.org/10.1007/s11069-026-08525-8",
+      "date": "2026-12-09",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1007/s11069-026-08525-8",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-09",
+        "issue_date": "2027-01",
+        "reported_date": "2026-12-09",
+        "future_date": false,
+        "authors": [
+          "Mutu Tantrige Osada Vishvajith Peiris",
+          "Nelum Bopitiyegedara",
+          "Nilantha Randeniya"
+        ],
+        "license_urls": [
+          "https://www.springernature.com/gp/researchers/text-and-data-mining",
+          "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "17f7298cb8611de8996804b0",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Potential contribution of marine Ecological Protection Red Lines to 30×30, a spatial representation assessment in Guangdong, China",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131567",
+      "date": "2027-01",
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131567",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Shuo Liu",
+          "Lintao Huang",
+          "Sheng Liu",
+          "Huiming Sun",
+          "Hui Huang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "1516ba41125df1a8cb92ba61",
+      "type": "文献",
+      "source": "Natural Hazards",
+      "title": "A multi-stage bivariate statistical framework for landslide susceptibility, vulnerability and risk assessment in Shimla District, NW Himalaya",
+      "url": "https://doi.org/10.1007/s11069-026-08545-4",
+      "date": "2026-12-09",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "metadata": {
+        "doi": "10.1007/s11069-026-08545-4",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-09",
+        "issue_date": "2027-01",
+        "reported_date": "2026-12-09",
+        "future_date": false,
+        "authors": [
+          "Prince Koundal",
+          "Vikram Sharma",
+          "Bishnupada Sarkar",
+          "Ambar Solanki",
+          "D. D. Sharma",
+          "Raghuveer Negi",
+          "Parvendra Kumar",
+          "Tripti Jayal"
+        ],
+        "license_urls": [
+          "https://www.springernature.com/gp/researchers/text-and-data-mining",
+          "https://www.springernature.com/gp/researchers/text-and-data-mining"
         ]
       },
       "relevance": 25,
@@ -430,7 +911,7 @@
       "source": "Journal of Hydrology",
       "title": "Constructing stage-storage curves for data-scarce small and medium-sized reservoirs by integrating high-resolution remote sensing and meta-learning",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136948",
-      "date": "2026-12",
+      "date": "2027-02",
       "topics": [
         "重大水工程与生态韧性"
       ],
@@ -441,9 +922,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
         "authors": [
           "Yangqian Li",
           "Zhiyong Wu",
@@ -35040,20 +35521,20 @@
       "source": "Global Environmental Change",
       "title": "Corrigendum to “Putting a time scale on emerging climate change stressors: a vulnerability index for Atlantic Ocean marine ecosystem services” [Glob. Environ. Change 101 (2026) 103251]",
       "url": "https://doi.org/10.1016/j.gloenvcha.2026.103255",
-      "date": "2026-11",
+      "date": "2026-12",
       "topics": [
         "生态系统服务与价值实现",
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-09",
       "metadata": {
         "doi": "10.1016/j.gloenvcha.2026.103255",
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-11",
-        "reported_date": "2026-11",
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
         "future_date": false,
         "authors": [
           "Alexandra Loveridge",
@@ -56978,17 +57459,311 @@
         }
       ],
       "new": 10
+    },
+    {
+      "date": "2026-12-09",
+      "checked_at": "2026-12-09T05:46:01+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 27,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 4,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 11,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 147,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 142,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 15,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 44,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 29,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 108,
+          "new": 4,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 24,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 27,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 33,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 13,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 23,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 58,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 38,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 62,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 32,
+          "new": 5,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 49,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 14
     }
   ],
   "latest": {
     "date": "2026-12-09",
-    "checked_at": "2026-12-08T21:31:39+00:00",
+    "checked_at": "2026-12-09T05:46:01+00:00",
     "sources": [
       {
         "source": "Nature",
         "status": "ok",
         "matched": 27,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -57036,8 +57811,8 @@
       {
         "source": "Journal of Hydrology",
         "status": "ok",
-        "matched": 140,
-        "new": 1,
+        "matched": 142,
+        "new": 2,
         "note": ""
       },
       {
@@ -57051,7 +57826,7 @@
         "source": "Environmental Research Letters",
         "status": "ok",
         "matched": 44,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -57064,22 +57839,22 @@
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
-        "matched": 104,
-        "new": 1,
+        "matched": 108,
+        "new": 4,
         "note": ""
       },
       {
         "source": "Global Environmental Change",
         "status": "ok",
-        "matched": 23,
+        "matched": 24,
         "new": 0,
         "note": ""
       },
       {
         "source": "Scientific Data",
         "status": "ok",
-        "matched": 26,
-        "new": 2,
+        "matched": 27,
+        "new": 1,
         "note": ""
       },
       {
@@ -57100,7 +57875,7 @@
         "source": "PNAS",
         "status": "ok",
         "matched": 23,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -57114,7 +57889,7 @@
         "source": "Environmental Science & Technology",
         "status": "ok",
         "matched": 38,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -57141,8 +57916,8 @@
       {
         "source": "Natural Hazards",
         "status": "ok",
-        "matched": 27,
-        "new": 0,
+        "matched": 32,
+        "new": 5,
         "note": ""
       },
       {
@@ -57162,8 +57937,8 @@
       {
         "source": "生态环境部新闻发布",
         "status": "ok",
-        "matched": 47,
-        "new": 1,
+        "matched": 49,
+        "new": 2,
         "note": ""
       },
       {
@@ -57272,7 +58047,7 @@
         "note": ""
       }
     ],
-    "new": 10
+    "new": 14
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
