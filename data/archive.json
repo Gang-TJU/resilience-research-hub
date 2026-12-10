@@ -40,6 +40,51 @@
       ]
     },
     {
+      "id": "c606b95cbfe2062488894c70",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "A runoff erosion energy-based model for multi-scale sediment yield prediction: slope to watershed applications in the Yellow River and Yangtze River Basins",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.136961",
+      "date": "2026-12",
+      "topics": [
+        "重大水工程与生态韧性"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.136961",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Han Liu",
+          "Jiao Zhang",
+          "Zhanbin Li",
+          "Shansong Guo",
+          "Peng Li",
+          "Lu Jia",
+          "Mingjiang Deng",
+          "Penghao Wang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 40,
+      "matched_phrases": [
+        "river basin"
+      ]
+    },
+    {
       "id": "ad39811cc4ba0fa360f07023",
       "type": "文献",
       "source": "Journal of Hydrology",
@@ -123,6 +168,46 @@
       "matched_phrases": [
         "streamflow"
       ]
+    },
+    {
+      "id": "8318c857e98ceeeb2d53f008",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "Comprehensive Climate, Soil, and Management Dataset for Cotton Irrigation in Xinjiang, China",
+      "url": "https://doi.org/10.1038/s41597-026-08656-4",
+      "date": "2026-12-10",
+      "topics": [
+        "水—能源—粮食协同安全",
+        "城市生态与气候健康",
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08656-4",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-10",
+        "issue_date": null,
+        "reported_date": "2026-12-10",
+        "future_date": false,
+        "authors": [
+          "Liang He",
+          "Ruifeng Xu",
+          "Yi Liu",
+          "Shuwei Yang",
+          "Guangzhou Li",
+          "Liejun Wang",
+          "Shenghao Gu",
+          "Weiguo Fu"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 35,
+      "matched_phrases": []
     },
     {
       "id": "da6b200bb59b668a055c9a4c",
@@ -250,7 +335,7 @@
       "source": "Journal of Hydrology",
       "title": "Influence of atmospheric evaporative demand formulations on global wetland projections derived from a topo–climate index",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136987",
-      "date": "2026-12",
+      "date": "2027-02",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -261,9 +346,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
         "authors": [
           "Daeha Kim",
           "Eunji Kim"
@@ -357,6 +442,81 @@
       "matched_phrases": []
     },
     {
+      "id": "ddaa600ba3fb0343ffc32d78",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "Housing-Dimensional Visual Inspection Image Dataset towards Aging Residential Buildings in Chinese Urban Physical Examinations",
+      "url": "https://doi.org/10.1038/s41597-026-09049-3",
+      "date": "2026-12-10",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1038/s41597-026-09049-3",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-10",
+        "issue_date": null,
+        "reported_date": "2026-12-10",
+        "future_date": false,
+        "authors": [
+          "Qichao Ban",
+          "Man Zhang",
+          "Tianyi Chen",
+          "Wenbin He",
+          "Helei Ren",
+          "Shuya Zhang",
+          "Yuhong Zhao",
+          "Jinming Jiang"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "c742246fa936d938521c83b9",
+      "type": "文献",
+      "source": "Hydrology and Earth System Sciences",
+      "title": "Incorporating irrigation effects into high-resolution daily land evaporation estimates over the Iberian Peninsula",
+      "url": "https://doi.org/10.5194/hess-30-7773-2026",
+      "date": "2026-12-10",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.5194/hess-30-7773-2026",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-10",
+        "issue_date": null,
+        "reported_date": "2026-12-10",
+        "future_date": false,
+        "authors": [
+          "Oscar M. Baez-Villanueva",
+          "Alfredo Crespo-Otero",
+          "Sara Modanesi",
+          "Pierre Laluet",
+          "Sergio Vicente-Serrano",
+          "Jaap Schellekens",
+          "Jacopo Dari",
+          "Hylke E. Beck"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "b58b2ff6035f0df0d23e0540",
       "type": "文献",
       "source": "Journal of Hydrology",
@@ -393,6 +553,25 @@
           "https://doi.org/10.15223/policy-029",
           "https://doi.org/10.15223/policy-004"
         ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "a7900c9da17fd3d82b136810",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "生态环境部关于2026年11月25日-12月7日作出的建设项目环境影响评价文件审批决定的公告",
+      "url": "https://www.mee.gov.cn/ywgz/hjyxpj/jsxmhjyxpj/ypzxmgg/202612/t20261208_1189000.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "url_date_hint": "2026-12-08",
+        "date_type": "URL日期线索，非核实发布日期"
       },
       "relevance": 25,
       "matched_phrases": []
@@ -473,6 +652,42 @@
       "matched_phrases": []
     },
     {
+      "id": "a24314cab3a3e4941887c45c",
+      "type": "文献",
+      "source": "Environmental Science & Technology",
+      "title": "Correction to “Evaluating Individual Infection Risk: The Interplay between Air Mixing Intensities and Occupant Dynamics”",
+      "url": "https://doi.org/10.1021/acs.est.6c18416",
+      "date": "2026-12-10",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1021/acs.est.6c18416",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-10",
+        "issue_date": null,
+        "reported_date": "2026-12-10",
+        "future_date": false,
+        "authors": [
+          "Hamed Sobhani",
+          "Gautam Vanama",
+          "Shengwei Zhu",
+          "Jiayu Lai",
+          "Kristen K. Coleman",
+          "Donald K. Milton",
+          "Jelena Srebric"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "8b4969d1d5727b10d01361d9",
       "type": "文献",
       "source": "Science Advances",
@@ -499,6 +714,79 @@
           "Senlin Xie",
           "Anfeng Hu",
           "Demetra Yancopoulos"
+        ],
+        "license_urls": []
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "80691a071fcdb0849e1007cc",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Declining effectiveness of soil amendments under sustained nitrogen inputs in acidified croplands: Reacidification risks and criteria for reapplication",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131594",
+      "date": "2027-01",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131594",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Yikun Li",
+          "Meiqing Jin",
+          "Weihong Wu"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "7366c4097cdc5bb7dd680c91",
+      "type": "文献",
+      "source": "Environmental Science & Technology",
+      "title": "A Large Contribution of New Particle Growth to Urban Air Pollution",
+      "url": "https://doi.org/10.1021/acs.est.6c07287",
+      "date": "2026-12-10",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1021/acs.est.6c07287",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-10",
+        "issue_date": null,
+        "reported_date": "2026-12-10",
+        "future_date": false,
+        "authors": [
+          "Shimeng Xu",
+          "Runlong Cai",
+          "Jin Wu",
+          "Yuyang Li",
+          "Chuang Li",
+          "Yueyang Li",
+          "Gan Yang",
+          "Rujing Yin"
         ],
         "license_urls": []
       },
@@ -684,6 +972,46 @@
       "matched_phrases": []
     },
     {
+      "id": "43da2f35135b5ba361f28e0d",
+      "type": "文献",
+      "source": "Water Research",
+      "title": "Hazard-driven prioritisation of transformation products during drinking water treatment",
+      "url": "https://doi.org/10.1016/j.watres.2026.127512",
+      "date": "2026-12",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1016/j.watres.2026.127512",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Ingrida Bagdonaite",
+          "Kas J. Houthuijs",
+          "Maria Margalef",
+          "Marja H. Lamoree",
+          "Frederic Béen"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "3869b46962446e5874d2009b",
       "type": "文献",
       "source": "Journal of Environmental Management",
@@ -849,6 +1177,40 @@
       "metadata": {
         "url_date_hint": "2026-12-08",
         "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "221395db05086ffde2f7e2db",
+      "type": "文献",
+      "source": "Nature Communications",
+      "title": "Dynamic resource allocation orchestrates physical simulation in the human brain",
+      "url": "https://doi.org/10.1038/s41467-026-79835-5",
+      "date": "2026-12-10",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "metadata": {
+        "doi": "10.1038/s41467-026-79835-5",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-10",
+        "issue_date": null,
+        "reported_date": "2026-12-10",
+        "future_date": false,
+        "authors": [
+          "Ling Long",
+          "Qiyue Wang",
+          "Qianli Yang",
+          "Le Chang"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
       },
       "relevance": 25,
       "matched_phrases": []
@@ -1423,7 +1785,7 @@
       "source": "Journal of Hydrology",
       "title": "Quantifying groundwater chloride contributions in a mixed land use setting: insights from the Credit River watershed, Canada",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136983",
-      "date": "2026-12",
+      "date": "2027-02",
       "topics": [
         "水—能源—粮食协同安全"
       ],
@@ -1434,9 +1796,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
         "authors": [
           "Ceilidh Mackie",
           "Jana Levison",
@@ -2490,11 +2852,7 @@
         "license_urls": [
           "https://www.elsevier.com/tdm/userlicense/1.0/",
           "https://www.elsevier.com/legal/tdmrep-license",
-          "https://doi.org/10.15223/policy-017",
-          "https://doi.org/10.15223/policy-037",
-          "https://doi.org/10.15223/policy-012",
-          "https://doi.org/10.15223/policy-029",
-          "https://doi.org/10.15223/policy-004"
+          "http://creativecommons.org/licenses/by/4.0/"
         ]
       },
       "relevance": 25,
@@ -13829,21 +14187,21 @@
       "source": "Journal of Hydrology",
       "title": "Disentangling the impacts of climate change and human activities on hydrological drought recovery from a daily grid-scale perspective",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136734",
-      "date": "2026-11",
+      "date": "2027-02",
       "topics": [
         "自然灾害风险治理",
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-10",
       "metadata": {
         "doi": "10.1016/j.jhydrol.2026.136734",
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-11",
-        "reported_date": "2026-11",
-        "future_date": false,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
         "authors": [
           "Yifan Pan",
           "Tao Peng",
@@ -42668,9 +43026,9 @@
       "id": "cfe233f2a7a0b3f5928b311f",
       "type": "文献",
       "source": "Environmental Research Letters",
-      "title": "Climate Change Exacerbated the Record-Breaking 2022 and 2025 Fire Weather Episodes in Spain",
+      "title": "Climate change exacerbated the record-breaking 2022 and 2025 fire weather episodes in Spain",
       "url": "https://doi.org/10.1088/1748-9326/aec57c",
-      "date": "2026-11-23",
+      "date": "2026-12-10",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -42680,21 +43038,23 @@
         "doi": "10.1088/1748-9326/aec57c",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-23",
-        "issue_date": null,
-        "reported_date": "2026-11-23",
+        "online_date": "2026-12-10",
+        "issue_date": "2026-12-14",
+        "reported_date": "2026-12-10",
         "future_date": false,
         "authors": [
-          "María Regina Ortiz Martin",
-          "D Barriopedro",
-          "Ricardo Garcia-Herrera",
-          "Joaquin Bedia",
+          "M Regina Ortiz-Martin",
+          "David Barriopedro",
+          "Ricardo García-Herrera",
+          "Joaquín Bedia",
           "Bernat Jiménez-Esteve",
           "Soledad Collazo"
         ],
         "license_urls": [
           "https://creativecommons.org/licenses/by/4.0/",
-          "https://iopscience.iop.org/info/page/text-and-data-mining"
+          "https://iopscience.iop.org/info/page/text-and-data-mining",
+          "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/",
+          "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/"
         ]
       },
       "relevance": 25,
@@ -58900,17 +59260,311 @@
         }
       ],
       "new": 24
+    },
+    {
+      "date": "2026-12-10",
+      "checked_at": "2026-12-10T09:37:42+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 26,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 4,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 8,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 11,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 149,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 152,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 15,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 43,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 29,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 113,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 24,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 30,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 33,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 16,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 21,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 58,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 40,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 62,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 32,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 47,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 10
     }
   ],
   "latest": {
     "date": "2026-12-10",
-    "checked_at": "2026-12-10T00:18:54+00:00",
+    "checked_at": "2026-12-10T09:37:42+00:00",
     "sources": [
       {
         "source": "Nature",
         "status": "ok",
         "matched": 26,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -58951,29 +59605,29 @@
       {
         "source": "Water Research",
         "status": "ok",
-        "matched": 148,
+        "matched": 149,
         "new": 1,
         "note": ""
       },
       {
         "source": "Journal of Hydrology",
         "status": "ok",
-        "matched": 150,
-        "new": 7,
+        "matched": 152,
+        "new": 1,
         "note": ""
       },
       {
         "source": "Hydrology and Earth System Sciences",
         "status": "ok",
-        "matched": 14,
-        "new": 0,
+        "matched": 15,
+        "new": 1,
         "note": ""
       },
       {
         "source": "Environmental Research Letters",
         "status": "ok",
         "matched": 43,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -58986,8 +59640,8 @@
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
-        "matched": 112,
-        "new": 4,
+        "matched": 113,
+        "new": 1,
         "note": ""
       },
       {
@@ -59000,14 +59654,14 @@
       {
         "source": "Scientific Data",
         "status": "ok",
-        "matched": 28,
-        "new": 1,
+        "matched": 30,
+        "new": 2,
         "note": ""
       },
       {
         "source": "Nature Communications",
         "status": "ok",
-        "matched": 32,
+        "matched": 33,
         "new": 1,
         "note": ""
       },
@@ -59015,14 +59669,14 @@
         "source": "Science Advances",
         "status": "ok",
         "matched": 16,
-        "new": 3,
+        "new": 0,
         "note": ""
       },
       {
         "source": "PNAS",
         "status": "ok",
         "matched": 21,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -59035,8 +59689,8 @@
       {
         "source": "Environmental Science & Technology",
         "status": "ok",
-        "matched": 38,
-        "new": 0,
+        "matched": 40,
+        "new": 2,
         "note": ""
       },
       {
@@ -59064,7 +59718,7 @@
         "source": "Natural Hazards",
         "status": "ok",
         "matched": 32,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -59085,7 +59739,7 @@
         "source": "生态环境部新闻发布",
         "status": "ok",
         "matched": 47,
-        "new": 2,
+        "new": 1,
         "note": ""
       },
       {
@@ -59194,7 +59848,7 @@
         "note": ""
       }
     ],
-    "new": 24
+    "new": 10
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
