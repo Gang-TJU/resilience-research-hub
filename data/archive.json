@@ -170,6 +170,66 @@
       ]
     },
     {
+      "id": "58985e12bcf539850f2c0efb",
+      "type": "文献",
+      "source": "Nature Communications",
+      "title": "ER fusogens maintain membrane reservoir to ensure brain function",
+      "url": "https://doi.org/10.1038/s41467-026-80142-2",
+      "date": "2026-12-11",
+      "topics": [
+        "重大水工程与生态韧性"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "metadata": {
+        "doi": "10.1038/s41467-026-80142-2",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-11",
+        "issue_date": null,
+        "reported_date": "2026-12-11",
+        "future_date": false,
+        "authors": [
+          "Hanchi Miao",
+          "Yuqi Wang",
+          "Yingying Huang",
+          "Haoyang Zhang",
+          "Lexin Zheng",
+          "Xin Zhou",
+          "Xiaoqun Wang",
+          "Dongmei Tang"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 40,
+      "matched_phrases": [
+        "reservoir"
+      ]
+    },
+    {
+      "id": "d77a35b6ee400c7d55cd8d40",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "生态环境部和国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026）",
+      "url": "https://www.mee.gov.cn/ywdt/xwfb/202612/t20261210_1189207.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现",
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "metadata": {
+        "url_date_hint": "2026-12-10",
+        "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
       "id": "b78130591f96961291fdc636",
       "type": "文献",
       "source": "Journal of Hydrology",
@@ -859,6 +919,25 @@
           "https://creativecommons.org/licenses/by/4.0",
           "https://creativecommons.org/licenses/by/4.0"
         ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "22cb54a8496ace03fca2a647",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "生态环境部关于2026年12月7日—2026年12月11日海洋工程建设项目生态环境影响评价文件受理情况的公示",
+      "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/gsq/202612/t20261211_1189237.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "metadata": {
+        "url_date_hint": "2026-12-11",
+        "date_type": "URL日期线索，非核实发布日期"
       },
       "relevance": 25,
       "matched_phrases": []
@@ -3556,9 +3635,9 @@
       "id": "a3ba42948bd096be7b0cf0e2",
       "type": "文献",
       "source": "Environmental Research Letters",
-      "title": "Policy Stringency Is Not Infrastructure: Policy-to-Infrastructure Translation and the Realism of Renewable Electricity Futures",
+      "title": "Policy stringency is not infrastructure: policy-to-infrastructure translation and the realism of renewable electricity futures",
       "url": "https://doi.org/10.1088/1748-9326/aecaeb",
-      "date": "2026-12-07",
+      "date": "2026-12-11",
       "topics": [
         "公共资源与治理"
       ],
@@ -3568,9 +3647,9 @@
         "doi": "10.1088/1748-9326/aecaeb",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-07",
-        "issue_date": null,
-        "reported_date": "2026-12-07",
+        "online_date": "2026-12-11",
+        "issue_date": "2026-12-14",
+        "reported_date": "2026-12-11",
         "future_date": false,
         "authors": [
           "Avri Eitan",
@@ -3578,7 +3657,9 @@
         ],
         "license_urls": [
           "https://creativecommons.org/licenses/by/4.0/",
-          "https://iopscience.iop.org/info/page/text-and-data-mining"
+          "https://iopscience.iop.org/info/page/text-and-data-mining",
+          "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/",
+          "https://publishingsupport.iopscience.iop.org/questions/alternative-author-rights-policies/"
         ]
       },
       "relevance": 25,
@@ -60825,11 +60906,305 @@
         }
       ],
       "new": 26
+    },
+    {
+      "date": "2026-12-11",
+      "checked_at": "2026-12-11T10:55:30+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 25,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 4,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 4,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 8,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 13,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 150,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 164,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 14,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 42,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 30,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 115,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 24,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 30,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 39,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 16,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 21,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 58,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 38,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 62,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 31,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 47,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 3
     }
   ],
   "latest": {
     "date": "2026-12-11",
-    "checked_at": "2026-12-11T02:50:33+00:00",
+    "checked_at": "2026-12-11T10:55:30+00:00",
     "sources": [
       {
         "source": "Nature",
@@ -60856,7 +61231,7 @@
         "source": "Nature Sustainability",
         "status": "ok",
         "matched": 4,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -60870,21 +61245,21 @@
         "source": "Water Resources Research",
         "status": "ok",
         "matched": 13,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Water Research",
         "status": "ok",
         "matched": 150,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Journal of Hydrology",
         "status": "ok",
         "matched": 164,
-        "new": 10,
+        "new": 0,
         "note": ""
       },
       {
@@ -60898,21 +61273,21 @@
         "source": "Environmental Research Letters",
         "status": "ok",
         "matched": 42,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Ecosystem Services",
         "status": "ok",
         "matched": 30,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
         "matched": 115,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -60932,8 +61307,8 @@
       {
         "source": "Nature Communications",
         "status": "ok",
-        "matched": 38,
-        "new": 5,
+        "matched": 39,
+        "new": 1,
         "note": ""
       },
       {
@@ -60947,7 +61322,7 @@
         "source": "PNAS",
         "status": "ok",
         "matched": 21,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -61119,7 +61494,7 @@
         "note": ""
       }
     ],
-    "new": 26
+    "new": 3
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
