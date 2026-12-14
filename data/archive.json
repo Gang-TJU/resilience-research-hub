@@ -1,6 +1,124 @@
 {
   "items": [
     {
+      "id": "f7f5e646955e5933153b27b5",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "The effects of three river-floodplain restoration approaches on ecosystem services and multifunctionality of the Upper Danube system",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131613",
+      "date": "2027-01",
+      "topics": [
+        "生态系统服务与价值实现",
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131613",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Bhargavi Nerikar",
+          "Praise Ainomugisha",
+          "Florian Borgwardt",
+          "Martin Tschikof",
+          "Thomas Hein",
+          "Elisabeth Bondar-Kunze"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 45,
+      "matched_phrases": [
+        "ecosystem service"
+      ]
+    },
+    {
+      "id": "601b610c494c598fae05f45c",
+      "type": "文献",
+      "source": "Ecological Economics",
+      "title": "Moving without cooling: residential mobility and persistent heat exposure in Vienna",
+      "url": "https://doi.org/10.1016/j.ecolecon.2026.109353",
+      "date": "2027-04",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "metadata": {
+        "doi": "10.1016/j.ecolecon.2026.109353",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-04",
+        "reported_date": "2027-04",
+        "future_date": true,
+        "authors": [
+          "Michael Friesenecker",
+          "Thomas Neier",
+          "Thomas Thaler"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "http://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 40,
+      "matched_phrases": [
+        "heat exposure"
+      ]
+    },
+    {
+      "id": "ff44c4cecf97c21644cdd635",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "Global Groundwater Stable Water Isotope Dataset",
+      "url": "https://doi.org/10.1038/s41597-026-09068-0",
+      "date": "2026-12-14",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "metadata": {
+        "doi": "10.1038/s41597-026-09068-0",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-14",
+        "issue_date": null,
+        "reported_date": "2026-12-14",
+        "future_date": false,
+        "authors": [
+          "Jiangwei Yang",
+          "Rui Li",
+          "Yinying Jiao",
+          "Yani Gun",
+          "Zhijie Zheng",
+          "Yuxin Miao",
+          "Wenmin Li",
+          "Qingyang Wang"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "f2600bb17db372f92c44a8a2",
       "type": "文献",
       "source": "Journal of Hydrology",
@@ -36,6 +154,25 @@
           "https://doi.org/10.15223/policy-029",
           "https://doi.org/10.15223/policy-004"
         ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "e783b51c70237c2d2cb255c3",
+      "type": "政策",
+      "source": "生态环境部政策文件",
+      "title": "关于印发《中国清洁发展机制基金赠款项目管理办法》的通知",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk03/202612/t20261214_1189301.html",
+      "date": null,
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "metadata": {
+        "url_date_hint": "2026-12-14",
+        "date_type": "URL日期线索，非核实发布日期"
       },
       "relevance": 25,
       "matched_phrases": []
@@ -118,12 +255,87 @@
       "matched_phrases": []
     },
     {
+      "id": "a02a9a256fef25fd8f393f03",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
+      "url": "https://doi.org/10.1038/s41597-026-09045-7",
+      "date": "2026-12-14",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "metadata": {
+        "doi": "10.1038/s41597-026-09045-7",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-14",
+        "issue_date": null,
+        "reported_date": "2026-12-14",
+        "future_date": false,
+        "authors": [
+          "Carolina Codato",
+          "Sara Tuozzo",
+          "Mariano Buccino",
+          "Mario Calabrese",
+          "Paolo De Girolamo",
+          "Andrea Lira Loarca",
+          "Giovanni Besio"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "98c31afde03f6b0ed686119d",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "Biodiversity and ecosystem functioning datasets from drying river networks in Europe and South America",
+      "url": "https://doi.org/10.1038/s41597-026-09079-x",
+      "date": "2026-12-14",
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "metadata": {
+        "doi": "10.1038/s41597-026-09079-x",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-14",
+        "issue_date": null,
+        "reported_date": "2026-12-14",
+        "future_date": false,
+        "authors": [
+          "Zoltán Csabai",
+          "Bálint Pernecker",
+          "Núria Bonada",
+          "Rubén del Campo",
+          "Martial Ferreol",
+          "Naiara López‐Rojo",
+          "Daniela Rosero-López",
+          "Gabriel Singer"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "74854b19f85fe8d81b68ae13",
       "type": "文献",
       "source": "Journal of Hydrology",
       "title": "Influence of climate variability on evaporation dynamics and isotopic composition of precipitation",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136957",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -134,9 +346,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Guillermo Barrientos",
           "Isadora León",
@@ -166,7 +378,7 @@
       "source": "Water Research",
       "title": "Functional-structural decoupling of aerobic granular sludge under acetochlor stress: Functional redundancy masks ecological deterioration",
       "url": "https://doi.org/10.1016/j.watres.2026.127535",
-      "date": "2026-12",
+      "date": "2027-02",
       "topics": [
         "生态系统服务与价值实现"
       ],
@@ -177,9 +389,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
         "authors": [
           "Bowen Qi",
           "Hang Xu",
@@ -295,7 +507,7 @@
       "source": "Journal of Hydrology",
       "title": "Accumulation of nitrogen-rich DOM is coupled with elevated CO2 emission potential upon reservoir impoundment in the Yangtze River",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137004",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "重大水工程与生态韧性"
       ],
@@ -306,9 +518,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Chu Zhao",
           "Guangrui Yang",
@@ -613,7 +825,7 @@
       "source": "Journal of Hydrology",
       "title": "Groundwater sulfur cycling and chemical weathering budget in coal mines: Constraints from multi-isotopic tracers and corrected forward modeling",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136979",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "水—能源—粮食协同安全"
       ],
@@ -624,9 +836,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Shen Qu",
           "Le Qiao",
@@ -3437,11 +3649,7 @@
         "license_urls": [
           "https://www.elsevier.com/tdm/userlicense/1.0/",
           "https://www.elsevier.com/legal/tdmrep-license",
-          "https://doi.org/10.15223/policy-017",
-          "https://doi.org/10.15223/policy-037",
-          "https://doi.org/10.15223/policy-012",
-          "https://doi.org/10.15223/policy-029",
-          "https://doi.org/10.15223/policy-004"
+          "http://creativecommons.org/licenses/by-nc-nd/4.0/"
         ]
       },
       "relevance": 25,
@@ -4254,7 +4462,7 @@
       "source": "Journal of Hydrology",
       "title": "Urban road waterlogging identification based on a wavelet-enhanced multi-scale segmentation model",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136974",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -4265,9 +4473,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Luyuan Wu",
           "Haoyu Wang",
@@ -5627,7 +5835,7 @@
       "source": "Journal of Hydrology",
       "title": "Dynamic soil structure and hydraulic properties under contrasting agricultural management: A process-based modeling approach",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.136944",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "公共资源与治理"
       ],
@@ -5638,9 +5846,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Daria Vdovenko",
           "Frederic Leuther",
@@ -64412,11 +64620,305 @@
         }
       ],
       "new": 5
+    },
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T09:31:32+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 19,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 13,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 154,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 175,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 14,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 36,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 31,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 126,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 24,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 29,
+          "new": 3,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 42,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 14,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 21,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 59,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 33,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 65,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 30,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 10,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 45,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 6
     }
   ],
   "latest": {
     "date": "2026-12-14",
-    "checked_at": "2026-12-14T01:17:18+00:00",
+    "checked_at": "2026-12-14T09:31:32+00:00",
     "sources": [
       {
         "source": "Nature",
@@ -64464,14 +64966,14 @@
         "source": "Water Research",
         "status": "ok",
         "matched": 154,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Journal of Hydrology",
         "status": "ok",
         "matched": 175,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -64498,8 +65000,8 @@
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
-        "matched": 125,
-        "new": 0,
+        "matched": 126,
+        "new": 1,
         "note": ""
       },
       {
@@ -64512,15 +65014,15 @@
       {
         "source": "Scientific Data",
         "status": "ok",
-        "matched": 26,
-        "new": 0,
+        "matched": 29,
+        "new": 3,
         "note": ""
       },
       {
         "source": "Nature Communications",
         "status": "ok",
         "matched": 42,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -64568,8 +65070,8 @@
       {
         "source": "Ecological Economics",
         "status": "ok",
-        "matched": 64,
-        "new": 0,
+        "matched": 65,
+        "new": 1,
         "note": ""
       },
       {
@@ -64582,8 +65084,8 @@
       {
         "source": "生态环境部政策文件",
         "status": "ok",
-        "matched": 9,
-        "new": 0,
+        "matched": 10,
+        "new": 1,
         "note": ""
       },
       {
@@ -64706,7 +65208,7 @@
         "note": ""
       }
     ],
-    "new": 5
+    "new": 6
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
