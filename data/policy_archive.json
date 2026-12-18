@@ -1,6 +1,177 @@
 {
   "records": [
     {
+      "id": "4c7a56f31d12264d9dbd25bb",
+      "title": "广东省人民政府办公厅关于印发广东省地质灾害综合防控能力提升工作方案（2026—2028年）的通知",
+      "url": "https://www.gd.gov.cn/zwgk/wjk/qbwj/ybh/content/post_5006914.html",
+      "region": "广东",
+      "source": "广东政府门户",
+      "department": "省级政府",
+      "issuer": "广东省人民政府办公厅",
+      "published": "2026-12-18",
+      "kind": "待核实政策线索",
+      "first_seen": "2026-12-18",
+      "verification": "官方网页已读取；元数据及效力仍需核实",
+      "date_note": "网页发布元数据，不等于成文日期",
+      "docno": "粤办函〔2026〕327号",
+      "text_status": "未获得满足完整性规则的条款正文；不可自动判定增删",
+      "checked_at": "2026-12-18T15:58:50+00:00",
+      "status_label": "效力状态待核实"
+    },
+    {
+      "id": "0c221c0f9e5a838355ba858a",
+      "title": "福建省人民政府办公厅关于印发《福建省自然灾害调查评估实施办法》的通知福建省人民政府办公厅关于印发《福建省自然灾害调查评估实施办法》的通知",
+      "url": "https://www.fujian.gov.cn/zwgk/zxwj/szfbgtwj/202612/t20261218_7268971.htm",
+      "region": "福建",
+      "source": "福建政府门户",
+      "department": "省级政府",
+      "issuer": "福建省人民政府办公厅",
+      "published": "2026-12-18",
+      "kind": "待核实政策线索",
+      "first_seen": "2026-12-18",
+      "verification": "官方网页已读取；元数据及效力仍需核实",
+      "date_note": "网页发布元数据，不等于成文日期",
+      "docno": "闽政办〔2026〕36号",
+      "articles": [
+        {
+          "article": "第一条",
+          "text": "为规范我省自然灾害调查评估工作，总结自然灾害防范应对活动经验教训，完善制度，补齐短板，提升防灾减灾救灾能力，切实维护人民群众生命财产安全和社会稳定，根据《中华人民共和国突发事件应对法》《自然灾害调查评估暂行办法》（国办发〔2025〕28号）以及《福建省突发事件总体应急预案》等规定，制定本办法。"
+        },
+        {
+          "article": "第二条",
+          "text": "本办法规定的自然灾害调查评估是指福建省辖区范围内的水旱、气象、地震、地质灾害和森林火灾等自然灾害发生后，为查明灾害起因、经过、性质、影响、损失、责任等开展的相关工作。法律法规另有规定的从其规定。"
+        },
+        {
+          "article": "第三条",
+          "text": "自然灾害调查评估分级组织开展。重大自然灾害调查评估由省人民政府组织开展；较大自然灾害调查评估由设区市（含平潭综合实验区，下同）人民政府视情组织开展；一般自然灾害调查评估由县（市、区）人民政府视情组织开展。"
+        },
+        {
+          "article": "第四条",
+          "text": "自然灾害调查评估应当坚持人民至上、生命至上，按照科学严谨、依法依规、实事求是、注重实效的原则，充分考虑自然灾害特点规律，总结经验教训，剖析问题，举一反三，提出防范应对等整改措施建议。"
+        },
+        {
+          "article": "第五条",
+          "text": "符合下列情形之一的，由省人民政府成立调查评估组，或者授权本级应急管理部门牵头成立调查评估组开展重大自然灾害的调查评估工作：（一）山洪、泥石流、崩塌、滑坡、森林火灾等灾害造成10人以上、30人以下死亡失踪的；（二）因自然灾害因素引发的垮塌、塌方、垮坝、倾覆、淹井、工程或者基础设施损毁等，造成10人以上、30人以下死亡失踪的；（三）地震、暴雨、洪涝、台风、风雹、雪灾和低温冷冻等，以及多灾复合造成的重大自然灾害，或者具有其他情形，需要开展调查评估的。"
+        },
+        {
+          "article": "第六条",
+          "text": "符合下列情形之一的，由设区市人民政府成立调查评估组，或者授权本级应急管理部门牵头成立调查评估组视情开展较大自然灾害的调查评估工作：（一）山洪、泥石流、崩塌、滑坡、森林火灾等灾害造成3人以上、10人以下死亡失踪的；（二）因自然灾害因素引发的垮塌、塌方、垮坝、倾覆、淹井、工程或者基础设施损毁等，造成3人以上、10人以下死亡失踪的；（三）地震、暴雨、洪涝、台风、风雹、雪灾和低温冷冻等，以及多灾复合造成的较大自然灾害，或者具有其他情形，需要开展调查评估的。"
+        },
+        {
+          "article": "第七条",
+          "text": "符合下列情形之一的，由县（市、区）人民政府成立调查评估组，或者授权本级应急管理部门牵头成立调查评估组视情开展一般自然灾害的调查评估工作：（一）山洪、泥石流、崩塌、滑坡、森林火灾等灾害造成1人以上、3人以下死亡失踪的；（二）因自然灾害因素引发的垮塌、塌方、垮坝、倾覆、淹井、工程或者基础设施损毁等，造成1人以上、3人以下死亡失踪的；（三）地震、暴雨、洪涝、台风、风雹、雪灾和低温冷冻等，以及多灾复合造成的一般自然灾害，或者具有其他情形，需要开展调查评估的。"
+        },
+        {
+          "article": "第八条",
+          "text": "自然灾害发生后，由负责调查评估的人民政府决定启动调查评估工作，或者由本级应急管理部门会同有关部门、单位对灾害情况和影响进行研判，提出调查评估启动建议，报负责调查评估的人民政府批准后，启动调查评估工作。在调查评估工作启动前，本级应急管理部门应当会同有关部门、单位派出工作组开展前期工作。"
+        },
+        {
+          "article": "第九条",
+          "text": "自然灾害存在下列情形之一的，上级人民政府可以提级调查评估：（一）性质严重、造成重大社会影响的；（二）可能构成迟报、漏报、谎报、瞒报或者虚假通报、公布信息的；（三）公众质疑灾害原因或者伤亡人数的；（四）相关工程或者基础设施可能存在重大质量安全问题的；（五）相关人员在灾害防治和应急处置等工作中涉嫌失职渎职的；（六）应急处置工作不服从上级人民政府统一领导、指挥和协调的；（七）跨市县行政区域发生，下级人民政府调查评估确有困难的；（八）其他上级人民政府认为应当提级调查评估的。提级调查评估的决定，由省级或者设区的市级应急管理部门提请本级人民政府作出。"
+        },
+        {
+          "article": "第十条",
+          "text": "对下列自然灾害调查评估，省、市防灾减灾救灾议事协调机构可以挂牌督办；省、市防灾减灾救灾议事协调机构办公室负责具体实施并承担挂牌督办事项，视情派出工作组现场督促指导：（一）舆论或者公众高度关注、造成较大社会影响的；（二）提级调查评估的；（三）调查评估未在法定时限内完成的；（四）调查评估中存在程序不规范、定性不准确、责任追究不到位等严重问题的；（五）其他上级人民政府认为应当挂牌督办的。"
+        },
+        {
+          "article": "第十一条",
+          "text": "自然灾害调查评估工作，经负责调查评估的人民政府批准同意后，成立调查评估组。调查评估组由应急管理部门牵头，相关涉灾部门、应急处置部门以及自然灾害发生地人民政府有关人员参加，也可以聘请有关专家参与调查评估工作。"
+        },
+        {
+          "article": "第十二条",
+          "text": "调查评估组实行组长负责制，组长由本级人民政府指定。通常内设综合组、技术组、管理组。（一）综合组负责调查评估组的统筹、协调和保障工作，制定调查评估工作方案和工作制度，组织召开各类会议，收集舆情和举报线索，统一报送工作信息，综合认定灾害性质，牵头起草灾害调查评估报告。（二）技术组负责查明灾害的基本情况、发生经过和灾害成因，确定致灾成灾的直接原因，剖析暴露的突出问题，从技术角度提出整改和防范措施建议，形成技术报告。（三）管理组负责查明灾害发生单位、地方党委、政府及其有关部门灾害防御履职和灾害应对处置情况，提出相关责任认定意见，必要时提出责任追究建议，针对存在的问题查找深层次原因，研究提出措施建议，形成管理报告。"
+        },
+        {
+          "article": "第十三条",
+          "text": "各有关单位按照以下分工为调查评估组提供工作支撑：（一）应急管理部门统筹协调调查评估工作，牵头组织应急处置评估、灾害损失评估工作；（二）公安机关负责维护灾害现场治安和交通秩序，协助评估人员伤亡失踪情况，配合调查评估组查明灾害过程中是否存在涉嫌犯罪行为，依法处理调查评估组或行政执法部门移交的涉嫌犯罪线索；（三）气象部门协助评估气象条件；（四）水文部门协助评估水文情况；（五）卫生健康部门协助评估人员伤亡和救治情况；（六）自然资源、交通运输、住建、水利、文化旅游、林业、海洋与渔业、海事、地震等自然灾害防治主管部门在各自领域为调查灾害基本情况、灾害成因分析进行支撑保障；（七）消防救援机构协助评估灾害现场救援情况；（八）自然灾害发生地的设区市人民政府配合和保障调查评估工作；（九）相关灾种另有分工安排的，从其规定。"
+        },
+        {
+          "article": "第十四条",
+          "text": "调查评估组应当制定调查评估工作方案和工作制度，明确目标任务、职责分工、重点事项、方法步骤等内容，以及协调配合、会商研判、调查回避、保密工作、档案管理等要求，注重加强调查评估各项工作的统筹协调和过程管理。调查评估组根据工作需要，可以委托有相应资质的技术服务机构进行勘查探测、检验检测鉴定、模拟推演等，为调查评估工作提供技术支撑。技术服务机构应当对所提供的技术服务负责。调查评估组成员应当公正严谨、恪尽职守，服从调查评估组安排，遵守调查评估组工作制度和纪律。未经调查评估组组长批准，调查评估组成员不得擅自发布有关灾害和调查评估信息。"
+        },
+        {
+          "article": "第十五条",
+          "text": "调查评估应当按照下列程序组织开展：（一）资料收集。收集汇总灾害损失及灾害影响相关监测、评估和统计调查数据；灾害防治和应对处置相关文件资料、工作记录、统计台账、图纸视频、工作总结等。（二）现场调查。勘查灾害现场情况，走访受灾群众，调查灾害发生经过，核实相关信息，收集现场证据，查明灾害造成人员伤亡具体情况、应急处置措施的执行效果及存在的问题。（三）分析评估。开展定量、定性分析，研究灾害发生的内在机理及外在影响、造成伤亡的主要原因，组织推演复盘，评估灾害防治和应急处置工作情况，针对存在的问题分析深层次原因，研究提出措施建议。（四）形成报告。梳理汇总相关调查评估信息，以证据为支撑，撰写、研讨、审核调查评估报告。必要时组织专家对调查评估报告进行技术评审。"
+        },
+        {
+          "article": "第十六条",
+          "text": "调查评估工作方法包括调阅资料、现场勘查、数据分析、走访座谈、征集线索、问询谈话、专家论证等。充分运用遥感监测、多元信息融合等现代化技术，结合相关部门和机构的分析资料及评估信息，深入开展统计、对比、模拟、推演等综合分析。"
+        },
+        {
+          "article": "第十七条",
+          "text": "自然灾害发生后，发生地县级以上地方人民政府应当及时组织收集、汇总和报告相关灾情、应急处置等信息数据，支持、配合调查评估组开展调查评估工作，并提供必要的工作条件和生活保障。调查评估涉及的单位和人员应当积极配合，在调查评估期间不得擅离职守，并应当随时接受调查评估组询问，如实说明情况，提供相关文件、资料、数据、记录等，不得隐瞒或者提供虚假信息。任何单位和个人不得阻挠和干涉自然灾害调查评估。"
+        },
+        {
+          "article": "第十八条",
+          "text": "调查评估组应当客观、审慎综合分析灾害不可抗力与人为过错等对灾害损失的影响。对调查评估发现违反《中华人民共和国突发事件应对法》和其他法律法规需要追责问责的，尤其是工程或者基础设施存在重大质量问题、相关人员在灾害防治和应急处置等工作中涉嫌失职渎职的，应当将相关问题线索及佐证材料移交有关机关查处。对发现涉嫌犯罪的，应当将线索移交司法机关处理。调查评估中发现采取有效措施避免灾害造成更大损失的，应当将有关情况提供给自然灾害发生地人民政府和有关部门。"
+        },
+        {
+          "article": "第十九条",
+          "text": "自然灾害调查评估报告应当包括灾害基本情况、灾害经过、灾害防治、应急准备、信息报送、应急处置、直接原因分析、主要问题、责任、教训、整改和防范措施建议等内容。调查评估组成员应当在调查评估报告上签名。调查评估组对自然灾害的成因、性质、责任处理建议等不能达成一致意见的，由调查评估组组长提出主导性意见，报请负责调查评估的人民政府决定。对支撑调查评估报告的证据材料、专项调查评估报告等资料，调查评估牵头部门应当严格做好档案管理。"
+        },
+        {
+          "article": "第二十条",
+          "text": "调查评估组应当自成立之日起60日内形成调查评估报告。特殊情况下，经负责调查评估的人民政府批准，可以适当延长期限，延长的期限不得超过60日。调查评估过程中开展技术鉴定的，所需时间不计入调查评估期限。"
+        },
+        {
+          "article": "第二十一条",
+          "text": "自然灾害调查评估报告由负责调查评估的人民政府批准。由上级防灾减灾救灾议事协调机构挂牌督办的调查评估，调查评估报告应当经上级防灾减灾救灾议事协调机构办公室审核同意后，再由负责调查评估的人民政府批准。"
+        },
+        {
+          "article": "第二十二条",
+          "text": "调查评估报告经批准后，调查评估组应当向灾害发生地有关人民政府印发调查评估报告，提出落实整改和防范措施建议的要求，并报上级防灾减灾救灾议事协调机构办公室备案。必要时召开警示教育会，开展案例剖析，吸取灾害教训，推动提高防灾减灾救灾能力。调查评估报告应当由调查评估组及时向社会公布，做好宣传解读工作，主动回应公众关切。依法应当保密的除外。"
+        },
+        {
+          "article": "第二十三条",
+          "text": "灾害发生地县级以上地方人民政府应当按照调查评估报告的要求，组织落实整改和防范措施建议。印发调查评估报告后一年内，由组织调查评估的单位牵头对整改工作进行督促落实。（一）重点内容。对照自然灾害调查评估报告，逐项核实整改和防范措施建议的整改落实情况。（二）评估督导方式。通过资料审查、座谈问询、查阅文件和走访核查等方式，了解整改和防范措施建议是否真正落实到位。（三）评估督导报告。评估督导结束后应当形成自然灾害评估督导报告，内容应当包含评估督导过程、总体评估意见、落实整改和防范措施建议情况、落实责任追究情况、评估发现的主要问题及相关工作建议等。"
+        },
+        {
+          "article": "第二十四条",
+          "text": "自然灾害评估督导报告由本级防灾减灾救灾议事协调机构同意后，报送上级防灾减灾救灾议事协调机构办公室备案，同时予以通报或公开。依法应当保密的除外。"
+        },
+        {
+          "article": "第二十五条",
+          "text": "建立自然灾害调查评估工作资金保障机制。地方各级人民政府开展的自然灾害调查评估工作经费由本级财政保障。"
+        },
+        {
+          "article": "第二十六条",
+          "text": "推动建立省防灾减灾救灾委员会自然灾害调查评估专家库，加强自然灾害调查评估专业力量和技术服务保障，做好技术服务机构培育发展和规范工作，发挥其在调查评估工作中的技术支撑作用。"
+        },
+        {
+          "article": "第二十七条",
+          "text": "自然资源、交通运输、住建、水利、文化旅游、林业、海洋与渔业、海事、地震等自然灾害防治主管部门，应加强自然灾害调查评估信息化建设，做好综合数据归集，实现调查评估信息资料数字化管理；加强自然灾害调查评估信息共享，畅通信息共享渠道，确保调查评估信息的准确性和全面性，提高调查评估工作效率和质量。"
+        },
+        {
+          "article": "第二十八条",
+          "text": "海洋、生物灾害等自然灾害需要开展调查评估的，参照本办法执行。"
+        },
+        {
+          "article": "第二十九条",
+          "text": "当出现灾害对社会影响不大且等级一时难以分清或工作需要等特殊情形，自然灾害发生地的上下级人民政府可成立自然灾害联合调查评估组，调查评估实施主体原则上以下级为主，并主动接受上级派出的调查评估督导组或专家组的现场督促指导。"
+        },
+        {
+          "article": "第三十条",
+          "text": "由于因灾重伤7日内经抢救或者重症监护救治无效死亡等，因灾死亡失踪人数发生变化，导致灾害等级变化，依照本办法规定应当由上级人民政府负责调查评估的，上级人民政府可以另行组织调查评估组进行调查评估。"
+        },
+        {
+          "article": "第三十一条",
+          "text": "较大、一般自然灾害调查评估的实施细则由设区市、县级人民政府结合实际情况制定或参照本办法组织实施。"
+        },
+        {
+          "article": "第三十二条",
+          "text": "本办法所称的“以上”包括本数，所称的“以下”不包括本数。"
+        },
+        {
+          "article": "第三十三条",
+          "text": "本办法自印发之日起施行，有效期5年。附件：来源：福建省人民政府门户网站扫一扫在手机上查看当前页面纠错评论评论政策文件文字解读图片解读在线访谈相关报道视频解读媒体解读新闻发布会媒体报道省政府部门省发改委省教育厅省科技厅省工信厅省民族宗教厅省公安厅省民政厅省司法厅省财政厅省人社厅省自然资源厅省生态环境厅省住建厅省交通运输厅省水利厅省农业农村厅省商务厅省文旅厅省卫健委省退役军人厅省应急厅省审计厅省外办省国资委省林业局省海洋渔业局省市场监管局省广电局省体育局省统计局省国动办省医保局省信访局省机关管理局省数据管理局省粮储局省监狱管理局省文物局省药监局市、县（区）福州市鼓楼区台江区仓山区晋安区马尾区长乐区福清市闽侯县连江县闽清县罗源县永泰县厦门市思明区湖里区集美区海沧区同安区翔安区漳州市芗城区龙文区龙海区长泰区漳浦县云霄县诏安县东山县平和县南靖县华安县泉州市鲤城区丰泽区洛江区泉港区石狮市晋江市南安市惠安县安溪县永春县德化县金门县三明市三元区沙县区永安市明溪县清流县宁化县建宁县泰宁县将乐县尤溪县大田县莆田市仙游县荔城区城厢区涵江区秀屿区南平市延平区建阳区邵武市武夷山市建瓯市顺昌县浦城县光泽县松溪县政和县龙岩市新罗区永定区上杭县武平县长汀县连城县漳平市宁德市蕉城区古田县屏南县周宁县寿宁县福安市柘荣县福鼎市霞浦县平潭综合实验区国务院部门外交部国防部国家发展和改革委员会教育部科学技术部工业和信息化部国家民族事务委员会公安部国家安全部民政部司法部财政部人力资源和社会保障部自然资源部生态环境部住房和城乡建设部交通运输部水利部农业农村部商务部文化和旅游部国家卫生健康委员会退役军人事务部应急管理部中国人民银行审计署国家语言文字工作委员会国家航天局国家原子能机构国家外国专家局国家海洋局国家核安全局国家乡村振兴局国务院国有资产监督管理委员会海关总署国家税务总局国家市场监督管理总局国家金融监督管理总局中国证券监督管理委员会国家广播电视总局国家体育总局国家信访局国家统计局国家知识产权局国家国际发展合作署国家医疗保障局国务院参事室国家机关事务管理局国家反垄断局国家认证认可监督管理委员会国家标准化管理委员会国家新闻出版署（国家版权局）国家宗教事务局国务院研究室国务院侨务办公室国务院港澳事务办公室国务院台湾事务办公室国家互联网信息办公室国务院新闻办公室新华通讯社中国科学院中国社会科学院中国工程院国务院发展研究中心中央广播电视总台中国气象局国家行政学院国家粮食和物资储备局国家能源局国家数据局国家国防科技工业局国家烟草专卖局国家移民管理局国家林业和草原局国家铁路局中国民用航空局国家邮政局国家文物局国家中医药管理局国家疾病预防控制局国家矿山安全监察局国家消防救援局国家外汇管理局国家药品监督管理局中央驻闽机构中国人民银行福建省分行中华人民共和国福州海关国家税务总局福建省税务局中华人民共和国福建海事局福建省气象局福建省地震局福建省通信管理局福建省邮政管理局福建省烟草专卖局中国民用航空福建安全监督管理局国家矿山安全监察局福建局中国科学院福建物质结构研究所财政部福建监管局商务部驻福州特派员办事处国家林业和草原局驻福州森林资源监督专员办事处国家统计局福建调查总队国家能源局福建监管办公室国家金融监督管理总局福建监管局中国证券监督管理委员会福建监管局中国铁路南昌局集团有限公司福州铁路办事处中国冶金地质总局二局中国人民银行厦门市分行中华人民共和国厦门海关中华人民共和国厦门海事法院国家金融监督管理总局厦门监管局中国证券监督管理委员会厦门监管局各省区市北京天津河北山西内蒙古辽宁吉林黑龙江上海江苏浙江安徽福建江西山东河南湖北湖南广东广西海南重庆四川贵州云南西藏陕西甘肃青海宁夏新疆香港澳门台湾新疆生产建设兵团新闻媒体人民日报新华网央视网中国网中国日报网光明网央广网中国新闻网福建日报福建省广播影视集团东南网福州日报厦门日报闽南日报泉州晚报三明日报湄洲日报闽北日报闽西日报闽东日报平潭时报其他福建省人民代表大会常务委员会中国人民政治协商会议福建省委员会福建省纪委监委福建省高级人民法院福建省人民检察院中共福建省委机构编制委员会办公室中共福建省委台湾工作办公室福建省直机关工会工委福建党史方志网福建省创新研究院福建省人民政府侨务办公室福建省人民政府发展研究中心福建社会科学院福建省农业科学院福建省政府投资项目评审中心福建省供销合作社联合社福建省地质局中国海峡人才市场福建省经济信息中心福建省民营经济发展促进中心福建省教育考试院福建省疾病预防控制中心武夷山国家公园管理局福建省人事考试中心福建省图书馆福建省卫生健康监督所福建省直单位住房公积金管理中心福建省公务员考试录用网福建省公共资源交易电子公共服务平台福建省公共资源交易电子行政监督平台福建省12345便民服务平台福建省网上办事大厅数字中国建设峰会福建12333公共服务网中国（福建）国际贸易单一窗口福建文明网信用中国信用中国（福建）福建省老年人体育协会省政府部门省发改委省教育厅省科技厅省工信厅省民族宗教厅省公安厅省民政厅省司法厅省财政厅省人社厅省自然资源厅省生态环境厅省住建厅省交通运输厅省水利厅省农业农村厅省商务厅省文旅厅省卫健委省退役军人厅省应急厅省审计厅省外办省国资委省林业局省海洋渔业局省市场监管局省广电局省体育局省统计局省国动办省医保局省信访局省机关管理局省数据管理局省粮储局省监狱管理局省文物局省药监局市、县（区）福州市鼓楼区台江区仓山区晋安区马尾区长乐区福清市闽侯县连江县闽清县罗源县永泰县厦门市思明区湖里区集美区海沧区同安区翔安区漳州市芗城区龙文区龙海区长泰区漳浦县云霄县诏安县东山县平和县南靖县华安县泉州市鲤城区丰泽区洛江区泉港区石狮市晋江市南安市惠安县安溪县永春县德化县金门县三明市三元区沙县区永安市明溪县清流县宁化县建宁县泰宁县将乐县尤溪县大田县莆田市仙游县荔城区城厢区涵江区秀屿区南平市延平区建阳区邵武市武夷山市建瓯市顺昌县浦城县光泽县松溪县政和县龙岩市新罗区永定区上杭县武平县长汀县连城县漳平市宁德市蕉城区古田县屏南县周宁县寿宁县福安市柘荣县福鼎市霞浦县平潭综合实验区国务院部门外交部国防部国家发展和改革委员会教育部科学技术部工业和信息化部国家民族事务委员会公安部国家安全部民政部司法部财政部人力资源和社会保障部自然资源部生态环境部住房和城乡建设部交通运输部水利部农业农村部商务部文化和旅游部国家卫生健康委员会退役军人事务部应急管理部中国人民银行审计署国家语言文字工作委员会国家航天局国家原子能机构国家外国专家局国家海洋局国家核安全局国家乡村振兴局国务院国有资产监督管理委员会海关总署国家税务总局国家市场监督管理总局国家金融监督管理总局中国证券监督管理委员会国家广播电视总局国家体育总局国家信访局国家统计局国家知识产权局国家国际发展合作署国家医疗保障局国务院参事室国家机关事务管理局国家反垄断局国家认证认可监督管理委员会国家标准化管理委员会国家新闻出版署（国家版权局）国家宗教事务局国务院研究室国务院侨务办公室国务院港澳事务办公室国务院台湾事务办公室国家互联网信息办公室国务院新闻办公室新华通讯社中国科学院中国社会科学院中国工程院国务院发展研究中心中央广播电视总台中国气象局国家行政学院国家粮食和物资储备局国家能源局国家数据局国家国防科技工业局国家烟草专卖局国家移民管理局国家林业和草原局国家铁路局中国民用航空局国家邮政局国家文物局国家中医药管理局国家疾病预防控制局国家矿山安全监察局国家消防救援局国家外汇管理局国家药品监督管理局中央驻闽机构中国人民银行福建省分行中华人民共和国福州海关国家税务总局福建省税务局中华人民共和国福建海事局福建省气象局福建省地震局福建省通信管理局福建省邮政管理局福建省烟草专卖局中国民用航空福建安全监督管理局国家矿山安全监察局福建局中国科学院福建物质结构研究所财政部福建监管局商务部驻福州特派员办事处国家林业和草原局驻福州森林资源监督专员办事处国家统计局福建调查总队国家能源局福建监管办公室国家金融监督管理总局福建监管局中国证券监督管理委员会福建监管局中国铁路南昌局集团有限公司福州铁路办事处中国冶金地质总局二局中国人民银行厦门市分行中华人民共和国厦门海关中华人民共和国厦门海事法院国家金融监督管理总局厦门监管局中国证券监督管理委员会厦门监管局各省区市北京天津河北山西内蒙古辽宁吉林黑龙江上海江苏浙江安徽福建江西山东河南湖北湖南广东广西海南重庆四川贵州云南西藏陕西甘肃青海宁夏新疆香港澳门台湾新疆生产建设兵团新闻媒体人民日报新华网央视网中国网中国日报网光明网央广网中国新闻网福建日报福建省广播影视集团东南网福州日报厦门日报闽南日报泉州晚报三明日报湄洲日报闽北日报闽西日报闽东日报平潭时报其他福建省人民代表大会常务委员会中国人民政治协商会议福建省委员会福建省纪委监委福建省高级人民法院福建省人民检察院中共福建省委机构编制委员会办公室中共福建省委台湾工作办公室福建省直机关工会工委福建党史方志网福建省创新研究院福建省人民政府侨务办公室福建省人民政府发展研究中心福建社会科学院福建省农业科学院福建省政府投资项目评审中心福建省供销合作社联合社福建省地质局中国海峡人才市场福建省经济信息中心福建省民营经济发展促进中心福建省教育考试院福建省疾病预防控制中心武夷山国家公园管理局福建省人事考试中心福建省图书馆福建省卫生健康监督所福建省直单位住房公积金管理中心福建省公务员考试录用网福建省公共资源交易电子公共服务平台福建省公共资源交易电子行政监督平台福建省12345便民服务平台福建省网上办事大厅数字中国建设峰会福建12333公共服务网中国（福建）国际贸易单一窗口福建文明网信用中国信用中国（福建）福建省老年人体育协会"
+        }
+      ],
+      "text_hash": "5176a32bb9bb618a35bbe6d7e86fad1d18f534dcdf4f376a0b588fbe0bf4e185",
+      "text_status": "编号连续且检测到末条施行标记；仍需人工复核全文",
+      "checked_at": "2026-12-18T15:58:50+00:00",
+      "status_label": "效力状态待核实"
+    },
+    {
       "id": "80daa45c298deee4b180d9ec",
       "title": "北京市规划和自然资源委员会关于发布《北京市矿业权出让底价评估管理办法（试行）》的通知北京市规划和自然资源委员会关于发布《北京市矿业权出让底价评估管理办法（试行）》的通知",
       "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261217_4999102.html",
@@ -2584,8 +2755,9 @@
       ],
       "text_hash": "b8859b8f562c35fc8010dc20239b0f06d1cafc0c7a4db85ca778c0b0236981b4",
       "text_status": "编号连续且检测到末条施行标记；仍需人工复核全文",
-      "checked_at": "2026-12-18T00:37:54+00:00",
-      "status_label": "已公布，尚未施行"
+      "checked_at": "2026-12-18T15:58:50+00:00",
+      "status_label": "已公布，尚未施行",
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     {
       "id": "f6e604446e39bf07a20bb5a5",
@@ -5013,7 +5185,7 @@
       ],
       "first_seen": "2026-11-27",
       "text_status": "未获得满足完整性规则的条款正文；不可自动判定增删",
-      "checked_at": "2026-12-18T00:37:54+00:00",
+      "checked_at": "2026-12-18T15:58:50+00:00",
       "status_label": "效力状态待核实"
     },
     {
@@ -14334,7 +14506,7 @@
       ],
       "text_hash": "050dc30a956d36900d9768c8c2182cf48b2eb4e6ff793eec94bbe3c12dfda55d",
       "text_status": "编号连续且检测到末条施行标记；仍需人工复核全文",
-      "checked_at": "2026-12-18T00:37:54+00:00",
+      "checked_at": "2026-12-18T15:58:50+00:00",
       "status_label": "按已核实施行日期已施行；请以最新官方效力记录为准"
     },
     {
@@ -14548,7 +14720,7 @@
       "kind": "待核实政策线索",
       "first_seen": "2026-12-18",
       "verification": "目录标题；发文机关、日期、正文待核实",
-      "checked_at": "2026-12-18T00:37:54+00:00",
+      "checked_at": "2026-12-18T15:58:50+00:00",
       "error": "<urlopen error [Errno 101] Network is unreachable>",
       "status_label": "效力状态待核实"
     },
@@ -14713,7 +14885,7 @@
       "first_seen": "2026-11-27",
       "verification": "目录标题；发文机关、日期、正文待核实",
       "status_label": "效力状态待核实",
-      "checked_at": "2026-12-18T00:37:54+00:00",
+      "checked_at": "2026-12-18T15:58:50+00:00",
       "error": "URL can't contain control characters. '/uiFramework/js/pdfjs/web/viewer.html?file=/web/articleFileDir/2026-10/20/fa517c0a7af848978d835a46400446e1/20261020175641"
     },
     {
@@ -14728,7 +14900,7 @@
       "kind": "待核实政策线索",
       "first_seen": "2026-11-27",
       "verification": "目录标题；发文机关、日期、正文待核实",
-      "checked_at": "2026-12-18T00:37:54+00:00",
+      "checked_at": "2026-12-18T15:58:50+00:00",
       "error": "HTTP Error 404: Not Found",
       "status_label": "效力状态待核实"
     },
@@ -15798,9 +15970,9 @@
     }
   ],
   "latest": {
-    "checked_at": "2026-12-18T00:37:54+00:00",
+    "checked_at": "2026-12-18T15:58:50+00:00",
     "date": "2026-12-18",
-    "new": 3,
+    "new": 2,
     "sources": [
       {
         "source": "国务院",
@@ -15942,9 +16114,9 @@
         "url": "https://www.ln.gov.cn/",
         "region": "辽宁",
         "department": "省级政府",
-        "status": "ok",
-        "matched": 2,
-        "note": ""
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
       },
       {
         "source": "吉林政府门户",
@@ -16005,9 +16177,9 @@
         "url": "https://www.fujian.gov.cn/",
         "region": "福建",
         "department": "省级政府",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        "status": "ok",
+        "matched": 1,
+        "note": ""
       },
       {
         "source": "江西政府门户",
@@ -16059,9 +16231,9 @@
         "url": "https://www.gd.gov.cn/",
         "region": "广东",
         "department": "省级政府",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        "status": "ok",
+        "matched": 1,
+        "note": ""
       },
       {
         "source": "广西政府门户",
@@ -16142,7 +16314,7 @@
         "department": "省级政府",
         "status": "failed",
         "matched": 0,
-        "note": "HTTP Error 412: Precondition Failed"
+        "note": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
         "source": "青海政府门户",
@@ -16196,20 +16368,227 @@
         "department": "水利",
         "status": "failed",
         "matched": 0,
+        "note": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1081)>"
+      },
+      {
+        "source": "福建农业农村 政策文件",
+        "url": "https://dara.gd.gov.cn/zwgk/zcwj/index.html",
+        "region": "福建",
+        "department": "农业农村",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "福建发展改革 北京发展改革委北京发展改革委",
+        "url": "https://fgw.beijing.gov.cn",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "福建发展改革 本委规范性文件(120)",
+        "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "ok",
+        "matched": 1,
+        "note": ""
+      },
+      {
+        "source": "福建发展改革 我委政策文件解读我委政策文件解读",
+        "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "ok",
+        "matched": 1,
+        "note": ""
+      },
+      {
+        "source": "福建发展改革 其他政策文件解读其他政策文件解读",
+        "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/qtzcwjjd/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "ok",
+        "matched": 1,
+        "note": ""
+      },
+      {
+        "source": "福建发展改革 省政府政策文件解读省政府政策文件解读",
+        "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/szfzcwjjd/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
         "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
       },
       {
-        "source": "福建农业农村 吉林农业农村厅",
-        "url": "https://agri.jl.gov.cn/",
+        "source": "福建发展改革 法定主动公开内容",
+        "url": "https://fgw.fujian.gov.cn/zfxxgkzl/fdzdgknr/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "福建发展改革 政策文件",
+        "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "ok",
+        "matched": 1,
+        "note": ""
+      },
+      {
+        "source": "福建发展改革 贵州省发展改革委贵州省发展改革委",
+        "url": "https://fgw.guizhou.gov.cn",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "source": "辽宁发展改革 政策文件库",
+        "url": "https://fgw.ln.gov.cn/fgw/zc/zcwjk/index.shtml",
+        "region": "辽宁",
+        "department": "发展改革",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "上海发展改革 政策文件政策文件",
+        "url": "https://fgw.sh.gov.cn/fgw_zcwjfl/index.html",
+        "region": "上海",
+        "department": "发展改革",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "福建发展改革 山西省发展改革委山西省发展改革委",
+        "url": "https://fgw.shanxi.gov.cn/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "source": "福建发展改革 天津市发展改革委天津市发展改革委",
+        "url": "https://fzgg.tj.gov.cn",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
+        "note": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "福建发展改革 安徽省发展改革委安徽省发展改革委",
+        "url": "https://fzggw.ah.gov.cn",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
+        "note": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "福建发展改革 重庆市发展改革委重庆市发展改革委",
+        "url": "https://fzggw.cq.gov.cn",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "source": "宁夏发展改革 发展改革委",
+        "url": "https://fzggw.nx.gov.cn/",
+        "region": "宁夏",
+        "department": "发展改革",
+        "status": "ok",
+        "matched": 1,
+        "note": ""
+      },
+      {
+        "source": "宁夏发展改革 自治区发展改革委行政规范性文件清单",
+        "url": "https://fzggw.nx.gov.cn/zcgh/gfxwj1/202308/t20230817_4224278.html",
+        "region": "宁夏",
+        "department": "发展改革",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "宁夏发展改革 自治区政府文件",
+        "url": "https://fzggw.nx.gov.cn/zcgh/zzqzc/",
+        "region": "宁夏",
+        "department": "发展改革",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "福建发展改革 河北省发展改革委河北省发展改革委",
+        "url": "https://hbdrc.hebei.gov.cn/",
+        "region": "福建",
+        "department": "发展改革",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "source": "福建农业农村 内蒙古农牧厅",
+        "url": "https://nmt.nmg.gov.cn/",
         "region": "福建",
         "department": "农业农村",
         "status": "failed",
         "matched": 0,
-        "note": "The read operation timed out"
+        "note": "redirect outside official domain"
       },
       {
-        "source": "福建农业农村 政策文件",
-        "url": "https://dara.gd.gov.cn/zwgk/zcwj/",
+        "source": "福建农业农村 安徽农业农村厅",
+        "url": "https://nync.ah.gov.cn/",
+        "region": "福建",
+        "department": "农业农村",
+        "status": "failed",
+        "matched": 0,
+        "note": "HTTP Error 403: Forbidden"
+      },
+      {
+        "source": "福建农业农村 河北农业农村厅",
+        "url": "https://nync.hebei.gov.cn/",
+        "region": "福建",
+        "department": "农业农村",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error [Errno 101] Network is unreachable>"
+      },
+      {
+        "source": "辽宁农业农村 政策法规",
+        "url": "https://nync.ln.gov.cn/nync/index/lnsnyfzfwzx/zcfg/index.shtml",
+        "region": "辽宁",
+        "department": "农业农村",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
+      },
+      {
+        "source": "福建农业农村 部门政策文件解读",
+        "url": "https://nynct.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/",
+        "region": "福建",
+        "department": "农业农村",
+        "status": "ok",
+        "matched": 1,
+        "note": ""
+      },
+      {
+        "source": "福建农业农村 其他政策文件解读",
+        "url": "https://nynct.fujian.gov.cn/jdhy/zcjd/qtzcwjjd/",
         "region": "福建",
         "department": "农业农村",
         "status": "warning",
@@ -16218,250 +16597,52 @@
       },
       {
         "source": "福建农业农村 政策法规",
-        "url": "https://dara.gd.gov.cn/zwgk/政策法规/",
+        "url": "https://nynct.fujian.gov.cn/xxgk/zcfg/",
         "region": "福建",
         "department": "农业农村",
-        "status": "failed",
-        "matched": 0,
-        "note": "'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)"
+        "status": "ok",
+        "matched": 2,
+        "note": ""
       },
       {
-        "source": "福建发展改革 政策文件政策文件",
-        "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/",
+        "source": "福建农业农村 省农业农村厅举行“人工智能+农业”企业路演",
+        "url": "https://nynct.jiangsu.gov.cn/art/2026/12/7/art_12433_11871493.html",
         "region": "福建",
-        "department": "发展改革",
+        "department": "农业农村",
         "status": "warning",
         "matched": 0,
         "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "福建发展改革 福建省发展改革委福建省发展改革委",
-        "url": "https://fgw.fujian.gov.cn",
-        "region": "福建",
-        "department": "发展改革",
+        "source": "江苏农业农村 政策法规",
+        "url": "https://nynct.jiangsu.gov.cn/col/col51417/index.html",
+        "region": "江苏",
+        "department": "农业农村",
         "status": "ok",
         "matched": 1,
         "note": ""
       },
       {
-        "source": "福建发展改革 省发改委省发改委",
-        "url": "https://fgw.fujian.gov.cn/",
-        "region": "福建",
-        "department": "发展改革",
-        "status": "ok",
-        "matched": 1,
-        "note": ""
-      },
-      {
-        "source": "福建发展改革 行政规范性文件行政规范性文件",
-        "url": "https://fgw.fujian.gov.cn/zfxxgkzl/fdzdgknr/bwgfx/",
-        "region": "福建",
-        "department": "发展改革",
+        "source": "宁夏农业农村 农业农村厅传达学习党的二十届五中全会精神",
+        "url": "https://nynct.nx.gov.cn/xwzx/tpxw/202611/t20261105_5391048.html",
+        "region": "宁夏",
+        "department": "农业农村",
         "status": "warning",
         "matched": 0,
         "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "福建发展改革 省发改委文件",
-        "url": "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/",
+        "source": "福建农业农村 山西农业农村厅",
+        "url": "https://nynct.shanxi.gov.cn/",
         "region": "福建",
-        "department": "发展改革",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "福建发展改革 行政规范性文件",
-        "url": "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkzc/gfwjk/",
-        "region": "福建",
-        "department": "发展改革",
-        "status": "ok",
-        "matched": 5,
-        "note": ""
-      },
-      {
-        "source": "福建发展改革 国家发展改革委文件国家发展改革委文件",
-        "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/gjfgwwj/",
-        "region": "福建",
-        "department": "发展改革",
-        "status": "ok",
-        "matched": 1,
-        "note": ""
-      },
-      {
-        "source": "福建发展改革 省发改委政策文件省发改委政策文件",
-        "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/sfgwgfxwj/",
-        "region": "福建",
-        "department": "发展改革",
-        "status": "ok",
-        "matched": 4,
-        "note": ""
-      },
-      {
-        "source": "福建发展改革 省政府政策文件省政府政策文件",
-        "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/szcfg/",
-        "region": "福建",
-        "department": "发展改革",
-        "status": "ok",
-        "matched": 4,
-        "note": ""
-      },
-      {
-        "source": "辽宁发展改革 省发展改革委",
-        "url": "https://fgw.ln.gov.cn/",
-        "region": "辽宁",
-        "department": "发展改革",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "福建发展改革 四川省发展改革委四川省发展改革委",
-        "url": "https://fgw.sc.gov.cn",
-        "region": "福建",
-        "department": "发展改革",
+        "department": "农业农村",
         "status": "failed",
         "matched": 0,
         "note": "<urlopen error [Errno 101] Network is unreachable>"
       },
       {
-        "source": "上海发展改革 市发展改革委市发展改革委",
-        "url": "https://fgw.sh.gov.cn/",
-        "region": "上海",
-        "department": "发展改革",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "上海发展改革 政策文件/政策文件",
-        "url": "https://fgw.sh.gov.cn/fgw_zcwj/index.html",
-        "region": "上海",
-        "department": "发展改革",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "天津发展改革 市发展改革委市发展改革委",
-        "url": "https://fzgg.tj.gov.cn/",
-        "region": "天津",
-        "department": "发展改革",
-        "status": "failed",
-        "matched": 0,
-        "note": "HTTP Error 403: Forbidden"
-      },
-      {
-        "source": "宁夏发展改革 自治区发展改革委文件",
-        "url": "https://fzggw.nx.gov.cn/zcgh/fgwwj/",
-        "region": "宁夏",
-        "department": "发展改革",
-        "status": "ok",
-        "matched": 2,
-        "note": ""
-      },
-      {
-        "source": "宁夏发展改革 规范性文件",
-        "url": "https://fzggw.nx.gov.cn/zcgh/gfxwj1/",
-        "region": "宁夏",
-        "department": "发展改革",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "宁夏发展改革 法定主动公开内容",
-        "url": "https://fzggw.nx.gov.cn/zwgk/zwgkml/",
-        "region": "宁夏",
-        "department": "发展改革",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "宁夏应急管理 自治区应急管理厅",
-        "url": "https://nxyjglt.nx.gov.cn/",
-        "region": "宁夏",
-        "department": "应急管理",
-        "status": "failed",
-        "matched": 0,
-        "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
-      },
-      {
-        "source": "辽宁农业农村 省农业农村厅",
-        "url": "https://nync.ln.gov.cn/",
-        "region": "辽宁",
-        "department": "农业农村",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "福建农业农村 市农业农村局",
-        "url": "https://nyncj.beijing.gov.cn/",
-        "region": "福建",
-        "department": "农业农村",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "福建农业农村 省农业农村厅省农业农村厅",
-        "url": "https://nynct.fujian.gov.cn/",
-        "region": "福建",
-        "department": "农业农村",
-        "status": "ok",
-        "matched": 2,
-        "note": ""
-      },
-      {
-        "source": "黑龙江农业农村 省农业农村厅",
-        "url": "https://nynct.hlj.gov.cn/",
-        "region": "黑龙江",
-        "department": "农业农村",
-        "status": "failed",
-        "matched": 0,
-        "note": "HTTP Error 403: Forbidden"
-      },
-      {
-        "source": "福建农业农村 江苏农业农村厅",
-        "url": "https://nynct.jiangsu.gov.cn/",
-        "region": "福建",
-        "department": "农业农村",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "江苏农业农村 农业农村部植物新品种复审委员会审理规定",
-        "url": "https://nynct.jiangsu.gov.cn/art/2026/10/9/art_51442_11840170.html",
-        "region": "江苏",
-        "department": "农业农村",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "江苏农业农村 江苏省农业农村厅2025年度法治政府建设情况报告",
-        "url": "https://nynct.jiangsu.gov.cn/art/2026/3/30/art_51443_11751666.html",
-        "region": "江苏",
-        "department": "农业农村",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "宁夏农业农村 自治区农业农村厅",
-        "url": "https://nynct.nx.gov.cn/",
-        "region": "宁夏",
-        "department": "农业农村",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "新疆农业农村 农业农村厅农业农村厅",
-        "url": "https://nynct.xinjiang.gov.cn/",
+        "source": "新疆农业农村 农业农村厅",
+        "url": "https://nynct.xinjiang.gov.cn",
         "region": "新疆",
         "department": "农业农村",
         "status": "warning",
@@ -16469,8 +16650,8 @@
         "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "新疆农业农村 法定主动公开内容",
-        "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113590/jumpkey.shtml",
+        "source": "新疆农业农村 自治区农业农村厅2024年度部门决算公开",
+        "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113601/202508/f350fe19a2bc491981b7a980d8f46425.shtml",
         "region": "新疆",
         "department": "农业农村",
         "status": "warning",
@@ -16478,17 +16659,26 @@
         "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "福建水利 省水利厅省水利厅",
-        "url": "https://slt.fujian.gov.cn/",
-        "region": "福建",
-        "department": "水利",
-        "status": "ok",
-        "matched": 11,
-        "note": ""
+        "source": "新疆农业农村 自治区农业农村厅主要领导深入驻村点慰问调研",
+        "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113625/202610/05aeec43f8594aea8f90aa3d7cee1c8d.shtml",
+        "region": "新疆",
+        "department": "农业农村",
+        "status": "warning",
+        "matched": 0,
+        "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "福建水利 法律、法规、规范性文件法律、法规、规范性文件",
-        "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/fdzdgknr/flfg/",
+        "source": "福建农业农村 浙江农业农村厅",
+        "url": "https://nynct.zj.gov.cn/",
+        "region": "福建",
+        "department": "农业农村",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      },
+      {
+        "source": "福建水利 法定主动公开内容",
+        "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/fdzdgknr/",
         "region": "福建",
         "department": "水利",
         "status": "warning",
@@ -16496,62 +16686,26 @@
         "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "福建水利 水利厅文件",
-        "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/xxgkml/",
-        "region": "福建",
-        "department": "水利",
-        "status": "ok",
-        "matched": 46,
-        "note": ""
-      },
-      {
-        "source": "福建水利 失效和废止的规范性文件失效和废止的规范性文件",
-        "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/xxgkml/xljb/sxhfzdgfxwj/",
-        "region": "福建",
-        "department": "水利",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "福建水利 行政规范性文件行政规范性文件",
-        "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/xxgkml/xljb/xzgfxwj/",
-        "region": "福建",
-        "department": "水利",
-        "status": "warning",
-        "matched": 0,
-        "note": "未匹配政策条目；可能需要专用解析或目录发现"
-      },
-      {
-        "source": "福建水利 行政规范性文件库",
-        "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/zc/gfxwj_31116/",
-        "region": "福建",
-        "department": "水利",
-        "status": "ok",
-        "matched": 44,
-        "note": ""
-      },
-      {
-        "source": "黑龙江水利 省水利厅",
-        "url": "https://slt.hlj.gov.cn/",
-        "region": "黑龙江",
+        "source": "辽宁水利 辽宁省水利厅",
+        "url": "https://slt.ln.gov.cn/slt/gb/index/index.shtml",
+        "region": "辽宁",
         "department": "水利",
         "status": "failed",
         "matched": 0,
-        "note": "HTTP Error 403: Forbidden"
+        "note": "HTTP Error 404: Not Found"
       },
       {
-        "source": "辽宁水利 省水利厅",
-        "url": "https://slt.ln.gov.cn/",
+        "source": "辽宁水利 行政审批处（政策法规处）",
+        "url": "https://slt.ln.gov.cn/slt/xwzx/slyw/xzspczcfgc/index.shtml",
         "region": "辽宁",
         "department": "水利",
         "status": "ok",
-        "matched": 3,
+        "matched": 1,
         "note": ""
       },
       {
-        "source": "辽宁水利 其他政策文件",
-        "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/qtzcwj/index.shtml",
+        "source": "辽宁水利 法定主动公开内容",
+        "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/index.shtml",
         "region": "辽宁",
         "department": "水利",
         "status": "warning",
@@ -16559,17 +16713,35 @@
         "note": "未匹配政策条目；可能需要专用解析或目录发现"
       },
       {
-        "source": "辽宁水利 行政法规",
-        "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/xzfg/index.shtml",
+        "source": "辽宁水利 法定主动公开内容",
+        "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/lzyj/index.shtml",
+        "region": "辽宁",
+        "department": "水利",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      },
+      {
+        "source": "辽宁水利 部门规章",
+        "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/gz/index.shtml",
         "region": "辽宁",
         "department": "水利",
         "status": "ok",
-        "matched": 5,
+        "matched": 10,
         "note": ""
       },
       {
-        "source": "辽宁水利 行政规范性文件",
-        "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/xzgfxwj/index.shtml",
+        "source": "辽宁水利 凌源市水务局实地调研水毁修复项目",
+        "url": "https://slt.ln.gov.cn/slt/ztbd/zthd/2026n/lnsslzhhfzj/2026101414121341620/index.shtml",
+        "region": "辽宁",
+        "department": "水利",
+        "status": "failed",
+        "matched": 0,
+        "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      },
+      {
+        "source": "辽宁水利 新民市水利局抢抓施工黄金期全速推进水毁工程修复",
+        "url": "https://slt.ln.gov.cn/slt/ztbd/zthd/2026n/lnsslzhhfzj/2026102923035556491/index.shtml",
         "region": "辽宁",
         "department": "水利",
         "status": "warning",
@@ -50161,6 +50333,787 @@
           "note": "未匹配政策条目；可能需要专用解析或目录发现"
         }
       ]
+    },
+    {
+      "checked_at": "2026-12-18T15:58:50+00:00",
+      "date": "2026-12-18",
+      "new": 2,
+      "sources": [
+        {
+          "source": "国务院",
+          "url": "https://www.gov.cn/zhengce/index.htm",
+          "region": "全国",
+          "department": "国务院",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "国务院政策文件库",
+          "url": "https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary",
+          "region": "全国",
+          "department": "国务院政策文件库",
+          "status": "failed",
+          "matched": 0,
+          "note": "robots.txt restricted"
+        },
+        {
+          "source": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/",
+          "region": "全国",
+          "department": "国家发展改革委",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部",
+          "url": "https://www.mwr.gov.cn/zw/",
+          "region": "全国",
+          "department": "水利部",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "水利部太湖流域管理局（部规章转载）",
+          "url": "https://www.tba.gov.cn/slbthlyglj/slbgzjgfxwj/slbgzjgfxwj.html",
+          "region": "全国",
+          "department": "水利部太湖流域管理局（部规章转载）",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "source": "生态环境部",
+          "url": "https://www.mee.gov.cn/zcwj/",
+          "region": "全国",
+          "department": "生态环境部",
+          "status": "ok",
+          "matched": 8,
+          "note": ""
+        },
+        {
+          "source": "自然资源部",
+          "url": "https://www.mnr.gov.cn/zwgk/",
+          "region": "全国",
+          "department": "自然资源部",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "source": "应急管理部",
+          "url": "https://www.mem.gov.cn/gk/tzgg/",
+          "region": "全国",
+          "department": "应急管理部",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "农业农村部",
+          "url": "https://www.moa.gov.cn/gk/",
+          "region": "全国",
+          "department": "农业农村部",
+          "status": "failed",
+          "matched": 0,
+          "note": "robots.txt restricted"
+        },
+        {
+          "source": "国家法律法规数据库",
+          "url": "https://flk.npc.gov.cn/",
+          "region": "全国",
+          "department": "国家法律法规数据库",
+          "status": "failed",
+          "matched": 0,
+          "note": "robots.txt restricted"
+        },
+        {
+          "source": "北京政府门户",
+          "url": "https://www.beijing.gov.cn/",
+          "region": "北京",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 5,
+          "note": ""
+        },
+        {
+          "source": "天津政府门户",
+          "url": "https://www.tj.gov.cn/",
+          "region": "天津",
+          "department": "省级政府",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "河北政府门户",
+          "url": "https://www.hebei.gov.cn/",
+          "region": "河北",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "山西政府门户",
+          "url": "https://www.shanxi.gov.cn/",
+          "region": "山西",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "内蒙古政府门户",
+          "url": "https://www.nmg.gov.cn/",
+          "region": "内蒙古",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "辽宁政府门户",
+          "url": "https://www.ln.gov.cn/",
+          "region": "辽宁",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "吉林政府门户",
+          "url": "https://www.jl.gov.cn/",
+          "region": "吉林",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "黑龙江政府门户",
+          "url": "https://www.hlj.gov.cn/",
+          "region": "黑龙江",
+          "department": "省级政府",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "上海政府门户",
+          "url": "https://www.shanghai.gov.cn/",
+          "region": "上海",
+          "department": "省级政府",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "江苏政府门户",
+          "url": "https://www.jiangsu.gov.cn/",
+          "region": "江苏",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "浙江政府门户",
+          "url": "https://www.zj.gov.cn/",
+          "region": "浙江",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "安徽政府门户",
+          "url": "https://www.ah.gov.cn/",
+          "region": "安徽",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "福建政府门户",
+          "url": "https://www.fujian.gov.cn/",
+          "region": "福建",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "江西政府门户",
+          "url": "https://www.jiangxi.gov.cn/",
+          "region": "江西",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "山东政府门户",
+          "url": "https://www.shandong.gov.cn/",
+          "region": "山东",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)>"
+        },
+        {
+          "source": "河南政府门户",
+          "url": "https://www.henan.gov.cn/",
+          "region": "河南",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "湖北政府门户",
+          "url": "https://www.hubei.gov.cn/",
+          "region": "湖北",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 412: Precondition Failed"
+        },
+        {
+          "source": "湖南政府门户",
+          "url": "https://www.hunan.gov.cn/",
+          "region": "湖南",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1081)>"
+        },
+        {
+          "source": "广东政府门户",
+          "url": "https://www.gd.gov.cn/",
+          "region": "广东",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "广西政府门户",
+          "url": "https://www.gxzf.gov.cn/",
+          "region": "广西",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "海南政府门户",
+          "url": "https://www.hainan.gov.cn/",
+          "region": "海南",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "重庆政府门户",
+          "url": "https://www.cq.gov.cn/",
+          "region": "重庆",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "四川政府门户",
+          "url": "https://www.sc.gov.cn/",
+          "region": "四川",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "贵州政府门户",
+          "url": "https://www.guizhou.gov.cn/",
+          "region": "贵州",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "云南政府门户",
+          "url": "https://www.yn.gov.cn/",
+          "region": "云南",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 418: "
+        },
+        {
+          "source": "西藏政府门户",
+          "url": "https://www.xizang.gov.cn/",
+          "region": "西藏",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 508: "
+        },
+        {
+          "source": "陕西政府门户",
+          "url": "https://www.shaanxi.gov.cn/",
+          "region": "陕西",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "甘肃政府门户",
+          "url": "https://www.gansu.gov.cn/",
+          "region": "甘肃",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "青海政府门户",
+          "url": "https://www.qinghai.gov.cn/",
+          "region": "青海",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "宁夏政府门户",
+          "url": "https://www.nx.gov.cn/",
+          "region": "宁夏",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "新疆政府门户",
+          "url": "https://www.xinjiang.gov.cn/",
+          "region": "新疆",
+          "department": "省级政府",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "天津省级政府政策目录",
+          "url": "https://www.tj.gov.cn/zwgk/szfwj/",
+          "region": "天津",
+          "department": "省级政府",
+          "status": "ok",
+          "matched": 2,
+          "note": ""
+        },
+        {
+          "source": "西藏省级政府政策目录",
+          "url": "https://www.xizang.gov.cn/zwgk/xxfb/zbwj/index.html",
+          "region": "西藏",
+          "department": "省级政府",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 508: "
+        },
+        {
+          "source": "湖南水利政策目录",
+          "url": "https://slt.hunan.gov.cn/slt/xxgk/zcfg/zcfg_1/fl/newxxgklist.html",
+          "region": "湖南",
+          "department": "水利",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1081)>"
+        },
+        {
+          "source": "福建农业农村 政策文件",
+          "url": "https://dara.gd.gov.cn/zwgk/zcwj/index.html",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建发展改革 北京发展改革委北京发展改革委",
+          "url": "https://fgw.beijing.gov.cn",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建发展改革 本委规范性文件(120)",
+          "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "福建发展改革 我委政策文件解读我委政策文件解读",
+          "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "福建发展改革 其他政策文件解读其他政策文件解读",
+          "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/qtzcwjjd/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "福建发展改革 省政府政策文件解读省政府政策文件解读",
+          "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/szfzcwjjd/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "福建发展改革 法定主动公开内容",
+          "url": "https://fgw.fujian.gov.cn/zfxxgkzl/fdzdgknr/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建发展改革 政策文件",
+          "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "福建发展改革 贵州省发展改革委贵州省发展改革委",
+          "url": "https://fgw.guizhou.gov.cn",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "辽宁发展改革 政策文件库",
+          "url": "https://fgw.ln.gov.cn/fgw/zc/zcwjk/index.shtml",
+          "region": "辽宁",
+          "department": "发展改革",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "上海发展改革 政策文件政策文件",
+          "url": "https://fgw.sh.gov.cn/fgw_zcwjfl/index.html",
+          "region": "上海",
+          "department": "发展改革",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建发展改革 山西省发展改革委山西省发展改革委",
+          "url": "https://fgw.shanxi.gov.cn/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "福建发展改革 天津市发展改革委天津市发展改革委",
+          "url": "https://fzgg.tj.gov.cn",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "福建发展改革 安徽省发展改革委安徽省发展改革委",
+          "url": "https://fzggw.ah.gov.cn",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "福建发展改革 重庆市发展改革委重庆市发展改革委",
+          "url": "https://fzggw.cq.gov.cn",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "宁夏发展改革 发展改革委",
+          "url": "https://fzggw.nx.gov.cn/",
+          "region": "宁夏",
+          "department": "发展改革",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "宁夏发展改革 自治区发展改革委行政规范性文件清单",
+          "url": "https://fzggw.nx.gov.cn/zcgh/gfxwj1/202308/t20230817_4224278.html",
+          "region": "宁夏",
+          "department": "发展改革",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "宁夏发展改革 自治区政府文件",
+          "url": "https://fzggw.nx.gov.cn/zcgh/zzqzc/",
+          "region": "宁夏",
+          "department": "发展改革",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建发展改革 河北省发展改革委河北省发展改革委",
+          "url": "https://hbdrc.hebei.gov.cn/",
+          "region": "福建",
+          "department": "发展改革",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "福建农业农村 内蒙古农牧厅",
+          "url": "https://nmt.nmg.gov.cn/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "failed",
+          "matched": 0,
+          "note": "redirect outside official domain"
+        },
+        {
+          "source": "福建农业农村 安徽农业农村厅",
+          "url": "https://nync.ah.gov.cn/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "福建农业农村 河北农业农村厅",
+          "url": "https://nync.hebei.gov.cn/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "辽宁农业农村 政策法规",
+          "url": "https://nync.ln.gov.cn/nync/index/lnsnyfzfwzx/zcfg/index.shtml",
+          "region": "辽宁",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建农业农村 部门政策文件解读",
+          "url": "https://nynct.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "福建农业农村 其他政策文件解读",
+          "url": "https://nynct.fujian.gov.cn/jdhy/zcjd/qtzcwjjd/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建农业农村 政策法规",
+          "url": "https://nynct.fujian.gov.cn/xxgk/zcfg/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "ok",
+          "matched": 2,
+          "note": ""
+        },
+        {
+          "source": "福建农业农村 省农业农村厅举行“人工智能+农业”企业路演",
+          "url": "https://nynct.jiangsu.gov.cn/art/2026/12/7/art_12433_11871493.html",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "江苏农业农村 政策法规",
+          "url": "https://nynct.jiangsu.gov.cn/col/col51417/index.html",
+          "region": "江苏",
+          "department": "农业农村",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "宁夏农业农村 农业农村厅传达学习党的二十届五中全会精神",
+          "url": "https://nynct.nx.gov.cn/xwzx/tpxw/202611/t20261105_5391048.html",
+          "region": "宁夏",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建农业农村 山西农业农村厅",
+          "url": "https://nynct.shanxi.gov.cn/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "新疆农业农村 农业农村厅",
+          "url": "https://nynct.xinjiang.gov.cn",
+          "region": "新疆",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "新疆农业农村 自治区农业农村厅2024年度部门决算公开",
+          "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113601/202508/f350fe19a2bc491981b7a980d8f46425.shtml",
+          "region": "新疆",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "新疆农业农村 自治区农业农村厅主要领导深入驻村点慰问调研",
+          "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113625/202610/05aeec43f8594aea8f90aa3d7cee1c8d.shtml",
+          "region": "新疆",
+          "department": "农业农村",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "福建农业农村 浙江农业农村厅",
+          "url": "https://nynct.zj.gov.cn/",
+          "region": "福建",
+          "department": "农业农村",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "福建水利 法定主动公开内容",
+          "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/fdzdgknr/",
+          "region": "福建",
+          "department": "水利",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "辽宁水利 辽宁省水利厅",
+          "url": "https://slt.ln.gov.cn/slt/gb/index/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "failed",
+          "matched": 0,
+          "note": "HTTP Error 404: Not Found"
+        },
+        {
+          "source": "辽宁水利 行政审批处（政策法规处）",
+          "url": "https://slt.ln.gov.cn/slt/xwzx/slyw/xzspczcfgc/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "ok",
+          "matched": 1,
+          "note": ""
+        },
+        {
+          "source": "辽宁水利 法定主动公开内容",
+          "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        },
+        {
+          "source": "辽宁水利 法定主动公开内容",
+          "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/lzyj/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "辽宁水利 部门规章",
+          "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/gz/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "ok",
+          "matched": 10,
+          "note": ""
+        },
+        {
+          "source": "辽宁水利 凌源市水务局实地调研水毁修复项目",
+          "url": "https://slt.ln.gov.cn/slt/ztbd/zthd/2026n/lnsslzhhfzj/2026101414121341620/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "failed",
+          "matched": 0,
+          "note": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+        },
+        {
+          "source": "辽宁水利 新民市水利局抢抓施工黄金期全速推进水毁工程修复",
+          "url": "https://slt.ln.gov.cn/slt/ztbd/zthd/2026n/lnsslzhhfzj/2026102923035556491/index.shtml",
+          "region": "辽宁",
+          "department": "水利",
+          "status": "warning",
+          "matched": 0,
+          "note": "未匹配政策条目；可能需要专用解析或目录发现"
+        }
+      ]
     }
   ],
   "discovered": [
@@ -50189,17 +51142,16 @@
       "department": "水利部太湖流域管理局（部规章转载）"
     },
     {
-      "name": "天津发展改革 国家发展改革委国家发展改革委",
+      "name": "宁夏发展改革 发展改革委发展改革委",
       "url": "https://www.ndrc.gov.cn",
-      "region": "天津",
+      "region": "宁夏",
       "department": "发展改革"
     },
     {
       "name": "天津发展改革 市发展改革委市发展改革委",
       "url": "https://fzgg.tj.gov.cn/",
       "region": "天津",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "天津生态环境 市生态环境局市生态环境局",
@@ -50267,8 +51219,7 @@
       "name": "福建农业农村 辽宁农业农村厅",
       "url": "https://nync.ln.gov.cn/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "黑龙江省级政府 法定主动公开内容法定主动公开内容",
@@ -50292,15 +51243,13 @@
       "name": "黑龙江水利 省水利厅",
       "url": "https://slt.hlj.gov.cn/",
       "region": "黑龙江",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "福建农业农村 黑龙江农业农村厅",
       "url": "https://nynct.hlj.gov.cn/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "黑龙江应急管理 省应急管理厅",
@@ -50312,8 +51261,7 @@
       "name": "上海发展改革 市发展改革委市发展改革委",
       "url": "https://fgw.sh.gov.cn/",
       "region": "上海",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "上海生态环境 市生态环境局市生态环境局",
@@ -50343,8 +51291,7 @@
       "name": "福建发展改革 福建省发改委福建省发改委",
       "url": "https://fgw.fujian.gov.cn/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "福建自然资源 省自然资源厅省自然资源厅",
@@ -50362,15 +51309,13 @@
       "name": "福建水利 省水利厅省水利厅",
       "url": "https://slt.fujian.gov.cn/",
       "region": "福建",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "福建农业农村 省农业农村厅省农业农村厅",
       "url": "https://nynct.fujian.gov.cn/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "宁夏省级政府 政策文件",
@@ -50415,18 +51360,16 @@
       "department": "水利"
     },
     {
-      "name": "宁夏农业农村 自治区农业农村厅",
+      "name": "宁夏农业农村 欢迎访问宁夏回族自治区农业农村厅",
       "url": "https://nynct.nx.gov.cn/",
       "region": "宁夏",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "宁夏应急管理 应急管理厅",
       "url": "https://nxyjglt.nx.gov.cn/",
       "region": "宁夏",
-      "department": "应急管理",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "应急管理"
     },
     {
       "name": "新疆省级政府 法定主动公开内容",
@@ -50456,8 +51399,7 @@
       "name": "新疆农业农村 农业农村厅农业农村厅",
       "url": "https://nynct.xinjiang.gov.cn/",
       "region": "新疆",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "新疆应急管理 应急管理厅应急管理厅",
@@ -50475,79 +51417,91 @@
       "name": "福建发展改革 政策文件",
       "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 法定主动公开内容",
       "url": "https://fgw.fujian.gov.cn/zfxxgkzl/fdzdgknr/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
-      "name": "福建发展改革 我委政策文件解读我委政策文件解读",
+      "name": "福建发展改革 我委政策文件解读",
       "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
-      "name": "福建发展改革 省政府政策文件解读省政府政策文件解读",
+      "name": "福建发展改革 省政府政策文件解读",
       "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/szfzcwjjd/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
-      "name": "福建发展改革 其他政策文件解读其他政策文件解读",
+      "name": "福建发展改革 其他政策文件解读",
       "url": "https://fgw.fujian.gov.cn/jdhy/zcjd/qtzcwjjd/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
-      "name": "福建发展改革 国家发展改革委国家发展改革委",
+      "name": "宁夏发展改革 国家发展改革委",
       "url": "https://www.ndrc.gov.cn/",
-      "region": "福建",
+      "region": "宁夏",
       "department": "发展改革"
     },
     {
       "name": "福建发展改革 北京发展改革委北京发展改革委",
       "url": "https://fgw.beijing.gov.cn",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 安徽省发展改革委安徽省发展改革委",
       "url": "https://fzggw.ah.gov.cn",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 天津市发展改革委天津市发展改革委",
       "url": "https://fzgg.tj.gov.cn",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 重庆市发展改革委重庆市发展改革委",
       "url": "https://fzggw.cq.gov.cn",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 河北省发展改革委河北省发展改革委",
       "url": "https://hbdrc.hebei.gov.cn/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁发展改革 政策文件库",
       "url": "https://fgw.ln.gov.cn/fgw/zc/zcwjk/index.shtml",
       "region": "辽宁",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "上海发展改革 政策文件政策文件",
       "url": "https://fgw.sh.gov.cn/fgw_zcwjfl/index.html",
       "region": "上海",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁农业农村 [盘锦]盘锦市农业农村局开展农机安全生产...",
@@ -50560,25 +51514,29 @@
       "name": "辽宁农业农村 政策法规",
       "url": "https://nync.ln.gov.cn/nync/index/lnsnyfzfwzx/zcfg/index.shtml",
       "region": "辽宁",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 政策法规",
       "url": "https://nynct.fujian.gov.cn/xxgk/zcfg/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 部门政策文件解读",
       "url": "https://nynct.fujian.gov.cn/jdhy/zcjd/bmzcwjjd/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 其他政策文件解读",
       "url": "https://nynct.fujian.gov.cn/jdhy/zcjd/qtzcwjjd/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 福建省网上办事大厅省农业农村厅分厅",
@@ -50590,25 +51548,29 @@
       "name": "宁夏农业农村 农业农村厅传达学习党的二十届五中全会精神",
       "url": "https://nynct.nx.gov.cn/xwzx/tpxw/202611/t20261105_5391048.html",
       "region": "宁夏",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "宁夏发展改革 发展改革委",
       "url": "https://fzggw.nx.gov.cn/",
       "region": "宁夏",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "新疆农业农村 自治区农业农村厅2024年度部门决算公开",
       "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113601/202508/f350fe19a2bc491981b7a980d8f46425.shtml",
       "region": "新疆",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "新疆农业农村 自治区农业农村厅主要领导深入驻村点慰问调研",
       "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113625/202610/05aeec43f8594aea8f90aa3d7cee1c8d.shtml",
       "region": "新疆",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "新疆生态环境 生态环境厅",
@@ -50620,7 +51582,8 @@
       "name": "新疆农业农村 农业农村厅",
       "url": "https://nynct.xinjiang.gov.cn",
       "region": "新疆",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "新疆应急管理 应急管理厅",
@@ -50632,14 +51595,14 @@
       "name": "福建水利 水利厅文件",
       "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/xxgkml/",
       "region": "福建",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "福建水利 法定主动公开内容",
       "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/fdzdgknr/",
       "region": "福建",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建水利 水利部太湖流域管理局水利部太湖流域管理局",
@@ -50657,52 +51620,54 @@
       "name": "辽宁水利 法定主动公开内容",
       "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/lzyj/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁水利 辽宁省水利厅",
       "url": "https://slt.ln.gov.cn/slt/gb/index/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁水利 行政审批处（政策法规处）",
       "url": "https://slt.ln.gov.cn/slt/xwzx/slyw/xzspczcfgc/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁水利 行政法规",
       "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/xzfg/index.shtml",
       "region": "辽宁",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "辽宁水利 部门规章",
       "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/gz/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁水利 行政规范性文件",
       "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/xzgfxwj/index.shtml",
       "region": "辽宁",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "辽宁水利 其他政策文件",
       "url": "https://slt.ln.gov.cn/slt/zfxxgk/zc/qtzcwj/index.shtml",
       "region": "辽宁",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "辽宁水利 法定主动公开内容",
       "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁农业农村 沈北新区农业农村局加快推进灾后水利设施修复重建",
@@ -50720,13 +51685,15 @@
       "name": "辽宁水利 新民市水利局抢抓施工黄金期全速推进水毁工程修复",
       "url": "https://slt.ln.gov.cn/slt/ztbd/zthd/2026n/lnsslzhhfzj/2026102923035556491/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "辽宁水利 凌源市水务局实地调研水毁修复项目",
       "url": "https://slt.ln.gov.cn/slt/ztbd/zthd/2026n/lnsslzhhfzj/2026101414121341620/index.shtml",
       "region": "辽宁",
-      "department": "水利"
+      "department": "水利",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "宁夏水利 法定主动公开内容",
@@ -51061,8 +52028,7 @@
       "name": "福建发展改革 政策文件政策文件",
       "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "福建发展改革 北京市发展改革系统网上政务服务大厅",
@@ -51080,71 +52046,61 @@
       "name": "福建农业农村 市农业农村局",
       "url": "https://nyncj.beijing.gov.cn/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "福建发展改革 四川省发展改革委四川省发展改革委",
       "url": "https://fgw.sc.gov.cn",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "福建发展改革 福建省发展改革委福建省发展改革委",
       "url": "https://fgw.fujian.gov.cn",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "福建发展改革 行政规范性文件",
       "url": "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkzc/gfwjk/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "福建发展改革 省发改委文件",
       "url": "https://fgw.fujian.gov.cn/zfxxgkzl/zfxxgkml/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "福建发展改革 行政规范性文件行政规范性文件",
       "url": "https://fgw.fujian.gov.cn/zfxxgkzl/fdzdgknr/bwgfx/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
-      "name": "福建发展改革 国家发展改革委文件",
+      "name": "福建发展改革 国家发展改革委文件国家发展改革委文件",
       "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/gjfgwwj/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
-      "name": "福建发展改革 省政府政策文件",
+      "name": "福建发展改革 省政府政策文件省政府政策文件",
       "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/szcfg/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
-      "name": "福建发展改革 省发改委政策文件",
+      "name": "福建发展改革 省发改委政策文件省发改委政策文件",
       "url": "https://fgw.fujian.gov.cn/zwgk/fgzd/sfgwgfxwj/",
       "region": "福建",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "上海发展改革 政策文件/政策文件",
       "url": "https://fgw.sh.gov.cn/fgw_zcwj/index.html",
       "region": "上海",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "江苏发展改革 法规规章规范性文件",
@@ -51171,28 +52127,26 @@
       "name": "宁夏发展改革 法定主动公开内容",
       "url": "https://fzggw.nx.gov.cn/zwgk/zwgkml/",
       "region": "宁夏",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "宁夏发展改革 自治区发展改革委文件",
       "url": "https://fzggw.nx.gov.cn/zcgh/fgwwj/",
       "region": "宁夏",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "宁夏发展改革 规范性文件",
       "url": "https://fzggw.nx.gov.cn/zcgh/gfxwj1/",
       "region": "宁夏",
-      "department": "发展改革",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "发展改革"
     },
     {
       "name": "宁夏发展改革 自治区发展改革委行政规范性文件清单",
       "url": "https://fzggw.nx.gov.cn/zcgh/gfxwj1/202308/t20230817_4224278.html",
       "region": "宁夏",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建生态环境 规范性文件",
@@ -51267,8 +52221,7 @@
       "name": "福建农业农村 江苏农业农村厅",
       "url": "https://nynct.jiangsu.gov.cn/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "江苏农业农村 行政规范性文件",
@@ -51281,36 +52234,31 @@
       "name": "新疆农业农村 法定主动公开内容",
       "url": "https://nynct.xinjiang.gov.cn/xjnynct/c113590/jumpkey.shtml",
       "region": "新疆",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "福建水利 行政规范性文件库",
       "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/zc/gfxwj_31116/",
       "region": "福建",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "福建水利 行政规范性文件行政规范性文件",
       "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/xxgkml/xljb/xzgfxwj/",
       "region": "福建",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "福建水利 失效和废止的规范性文件失效和废止的规范性文件",
       "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/xxgkml/xljb/sxhfzdgfxwj/",
       "region": "福建",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "福建水利 法律、法规、规范性文件法律、法规、规范性文件",
       "url": "https://slt.fujian.gov.cn/xxgk/zfxxgk/fdzdgknr/flfg/",
       "region": "福建",
-      "department": "水利",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "水利"
     },
     {
       "name": "新疆水利 政策法规",
@@ -51329,8 +52277,7 @@
       "name": "福建农业农村 吉林农业农村厅",
       "url": "https://agri.jl.gov.cn/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "新疆应急管理 省应急管理厅省应急管理厅",
@@ -51349,7 +52296,8 @@
       "name": "福建农业农村 政策文件",
       "url": "https://dara.gd.gov.cn/zwgk/zcwj/index.html",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 省农业农村厅组织老同志赴江门市学习调研",
@@ -51362,49 +52310,57 @@
       "name": "福建农业农村 河北农业农村厅",
       "url": "https://nync.hebei.gov.cn/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 山西农业农村厅",
       "url": "https://nynct.shanxi.gov.cn/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 内蒙古农牧厅",
       "url": "https://nmt.nmg.gov.cn/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 浙江农业农村厅",
       "url": "https://nynct.zj.gov.cn/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 安徽农业农村厅",
       "url": "https://nync.ah.gov.cn/",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 本委规范性文件(120)",
       "url": "https://fgw.beijing.gov.cn/fgwzwgk/2024zcwj/bwgfxwj/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 山西省发展改革委山西省发展改革委",
       "url": "https://fgw.shanxi.gov.cn/",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建发展改革 贵州省发展改革委贵州省发展改革委",
       "url": "https://fgw.guizhou.gov.cn",
       "region": "福建",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "江苏发展改革 政策文件",
@@ -51417,7 +52373,8 @@
       "name": "宁夏发展改革 自治区政府文件",
       "url": "https://fzggw.nx.gov.cn/zcgh/zzqzc/",
       "region": "宁夏",
-      "department": "发展改革"
+      "department": "发展改革",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建生态环境 省生态环境厅主动公开文件",
@@ -51451,35 +52408,32 @@
       "name": "江苏农业农村 政策法规",
       "url": "https://nynct.jiangsu.gov.cn/col/col51417/index.html",
       "region": "江苏",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "福建农业农村 政策法规",
       "url": "https://dara.gd.gov.cn/zwgk/政策法规/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "福建农业农村 政策文件",
       "url": "https://dara.gd.gov.cn/zwgk/zcwj/",
       "region": "福建",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "江苏农业农村 农业农村部植物新品种复审委员会审理规定",
       "url": "https://nynct.jiangsu.gov.cn/art/2026/10/9/art_51442_11840170.html",
       "region": "江苏",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "江苏农业农村 江苏省农业农村厅2025年度法治政府建设情况报告",
       "url": "https://nynct.jiangsu.gov.cn/art/2026/3/30/art_51443_11751666.html",
       "region": "江苏",
-      "department": "农业农村",
-      "last_checked": "2026-12-18T00:37:54+00:00"
+      "department": "农业农村"
     },
     {
       "name": "宁夏农业农村 农业农村厅强化技术全链条支撑助力项目高质量实施",
@@ -51492,7 +52446,8 @@
       "name": "福建农业农村 省农业农村厅举行“人工智能+农业”企业路演",
       "url": "https://nynct.jiangsu.gov.cn/art/2026/12/7/art_12433_11871493.html",
       "region": "福建",
-      "department": "农业农村"
+      "department": "农业农村",
+      "last_checked": "2026-12-18T15:58:50+00:00"
     },
     {
       "name": "宁夏水利 自治区水利厅召开党组会议自治区水利厅召开党组会议",
