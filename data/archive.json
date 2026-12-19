@@ -89,6 +89,88 @@
       ]
     },
     {
+      "id": "ae26cdc87e6997a31d3eb9fb",
+      "type": "文献",
+      "source": "Global Environmental Change",
+      "title": "Climate insurance policy adoption and risk perception: A cultural cognitive perspective",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2026.103280",
+      "date": "2027-02",
+      "topics": [
+        "自然灾害风险治理",
+        "城市生态与气候健康",
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "doi": "10.1016/j.gloenvcha.2026.103280",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
+        "authors": [
+          "Yubing Wang",
+          "Gongbu Zeren",
+          "Jinhua Liu"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 35,
+      "matched_phrases": []
+    },
+    {
+      "id": "e5c107b79999fb0bccc7edcc",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Investigation on landscape ecological risk assessment and driving mechanisms at optimal spatial scales in the Chang-Zhu-Tan metropolitan area",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131658",
+      "date": "2027-01",
+      "topics": [
+        "生态系统服务与价值实现",
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131658",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Tao Wang",
+          "Xiying Wang",
+          "Hao Wang",
+          "Fengcun Huang",
+          "Zhen Song",
+          "Xuming Hu"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
       "id": "ed0991b1dcf76ffdf57309de",
       "type": "文献",
       "source": "Journal of Environmental Management",
@@ -170,6 +252,89 @@
       "matched_phrases": []
     },
     {
+      "id": "ca8c6866749a91961979eeb6",
+      "type": "文献",
+      "source": "Global Environmental Change",
+      "title": "A global analysis of climate justice integration in urban adaptation plans",
+      "url": "https://doi.org/10.1016/j.gloenvcha.2026.103279",
+      "date": "2027-02",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "doi": "10.1016/j.gloenvcha.2026.103279",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-02",
+        "reported_date": "2027-02",
+        "future_date": true,
+        "authors": [
+          "Sidique Gawusu",
+          "Seidu Abdulai Jamatutu",
+          "Abubakari Ahmed",
+          "Alfred Dongzagla",
+          "Abdul-Rashid Adam",
+          "Abdul Alim Ibrahim",
+          "Mohammed Okoe Alhassan"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "b89df4f514afe9ca5389d85b",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Constraining hydrogeological structural uncertainty in groundwater modeling using Akaike-weighted lithological realizations in the Beijing Plain",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137038",
+      "date": "2026-12",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137038",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Jianchong Sun",
+          "Litang Hu",
+          "Binghua Li",
+          "Lei Tian",
+          "Kangning Sun",
+          "Pei Wang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "8d2a1a7ffc42a7ee6b5ed363",
       "type": "文献",
       "source": "Environmental Research Letters",
@@ -205,6 +370,48 @@
       "matched_phrases": []
     },
     {
+      "id": "809c7331bc806fa2a91ec266",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Improving groundwater inverse modeling: A hybrid framework integrating D-DREAM with a Transformer-based surrogate model",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137035",
+      "date": "2026-12",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137035",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Lanxin Wang",
+          "Fei Guo",
+          "Liang Zhang",
+          "Shilong Li",
+          "Ziyu Yan",
+          "Xiaojian Li",
+          "Hong Zhang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "6c8889d43d1fe022a1e01afe",
       "type": "文献",
       "source": "Nature Communications",
@@ -233,6 +440,63 @@
           "https://creativecommons.org/licenses/by-nc-nd/4.0",
           "https://creativecommons.org/licenses/by-nc-nd/4.0"
         ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "4dbb619ed1511eeb5529c096",
+      "type": "文献",
+      "source": "Nature Communications",
+      "title": "HERCULES: a Bayesian framework for cross-ancestry polygenic risk prediction with functional annotations",
+      "url": "https://doi.org/10.1038/s41467-026-81269-y",
+      "date": "2026-12-19",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "doi": "10.1038/s41467-026-81269-y",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-19",
+        "issue_date": null,
+        "reported_date": "2026-12-19",
+        "future_date": false,
+        "authors": [
+          "Zhonghe Shao",
+          "Tongyan Liu",
+          "Shizhen Xiang",
+          "Yuge Ye",
+          "Yifan Kong",
+          "Xi Cao",
+          "Yunlong Guan",
+          "Ping Zeng"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "1a5f2dd3d644f68638823a19",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "生态环境部党组召开会议",
+      "url": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261219_1190234.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "metadata": {
+        "url_date_hint": "2026-12-19",
+        "date_type": "URL日期线索，非核实发布日期"
       },
       "relevance": 25,
       "matched_phrases": []
@@ -509,7 +773,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127567",
         "source_api": "Crossref",
@@ -908,7 +1172,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127566",
         "source_api": "Crossref",
@@ -1004,7 +1268,7 @@
       "source": "Journal of Hydrology",
       "title": "A PPO-assisted NSGA-III framework with adaptive fidelity control for efficient multi-objective flood operation of parallel reservoir systems",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137011",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "重大水工程与生态韧性",
         "自然灾害风险治理"
@@ -1016,9 +1280,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Cheng Chen",
           "Binquan Li",
@@ -1118,7 +1382,7 @@
       "source": "Journal of Hydrology",
       "title": "High-resolution mapping of N2 and N2O reveals substantial nitrogen removal in cascading reservoirs of the Upper Mekong River",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137013",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "重大水工程与生态韧性"
       ],
@@ -1129,9 +1393,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Guo Xiaojuan",
           "Andreas Lorke",
@@ -1518,7 +1782,7 @@
       "source": "Journal of Hydrology",
       "title": "Quantifying the direct and indirect effects of water transfers and modern irrigation on slowing groundwater depletion in an arid endorheic basin",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137037",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "水—能源—粮食协同安全"
       ],
@@ -1529,9 +1793,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Wenju Cheng",
           "Wei Liu",
@@ -1744,7 +2008,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127562",
         "source_api": "Crossref",
@@ -2235,7 +2499,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127556",
         "source_api": "Crossref",
@@ -2327,7 +2591,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127559",
         "source_api": "Crossref",
@@ -2655,7 +2919,7 @@
       "source": "Journal of Hydrology",
       "title": "Physics-informed flash flood simulation in mountainous catchments via an AI-driven coupled framework",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137033",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "自然灾害风险治理"
       ],
@@ -2666,9 +2930,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Weitian Chen",
           "Yue Zheng",
@@ -3127,7 +3391,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127536",
         "source_api": "Crossref",
@@ -3682,7 +3946,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127552",
         "source_api": "Crossref",
@@ -3865,7 +4129,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127550",
         "source_api": "Crossref",
@@ -4251,7 +4515,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127538",
         "source_api": "Crossref",
@@ -4446,7 +4710,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127535",
         "source_api": "Crossref",
@@ -4657,7 +4921,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127520",
         "source_api": "Crossref",
@@ -4762,7 +5026,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127530",
         "source_api": "Crossref",
@@ -6507,7 +6771,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127525",
         "source_api": "Crossref",
@@ -8063,7 +8327,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127512",
         "source_api": "Crossref",
@@ -8176,7 +8440,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127511",
         "source_api": "Crossref",
@@ -10534,7 +10798,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127504",
         "source_api": "Crossref",
@@ -11466,7 +11730,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127483",
         "source_api": "Crossref",
@@ -13093,7 +13357,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127449",
         "source_api": "Crossref",
@@ -13572,7 +13836,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127453",
         "source_api": "Crossref",
@@ -14607,7 +14871,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127445",
         "source_api": "Crossref",
@@ -16765,7 +17029,7 @@
         "重大水工程与生态韧性"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127386",
         "source_api": "Crossref",
@@ -16896,7 +17160,7 @@
         "重大水工程与生态韧性"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127379",
         "source_api": "Crossref",
@@ -17267,7 +17531,7 @@
         "重大水工程与生态韧性"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127088",
         "source_api": "Crossref",
@@ -19352,7 +19616,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127178",
         "source_api": "Crossref",
@@ -20475,7 +20739,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127265",
         "source_api": "Crossref",
@@ -20763,7 +21027,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127195",
         "source_api": "Crossref",
@@ -21739,7 +22003,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127064",
         "source_api": "Crossref",
@@ -21774,7 +22038,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127072",
         "source_api": "Crossref",
@@ -23683,7 +23947,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127278",
         "source_api": "Crossref",
@@ -23987,7 +24251,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127153",
         "source_api": "Crossref",
@@ -24181,7 +24445,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127206",
         "source_api": "Crossref",
@@ -24416,7 +24680,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127115",
         "source_api": "Crossref",
@@ -24664,7 +24928,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127346",
         "source_api": "Crossref",
@@ -24814,7 +25078,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127068",
         "source_api": "Crossref",
@@ -25359,7 +25623,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127325",
         "source_api": "Crossref",
@@ -25662,7 +25926,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127138",
         "source_api": "Crossref",
@@ -25740,7 +26004,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127352",
         "source_api": "Crossref",
@@ -25860,7 +26124,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127343",
         "source_api": "Crossref",
@@ -25940,7 +26204,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127347",
         "source_api": "Crossref",
@@ -26208,7 +26472,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127093",
         "source_api": "Crossref",
@@ -26374,7 +26638,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127150",
         "source_api": "Crossref",
@@ -27220,7 +27484,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127204",
         "source_api": "Crossref",
@@ -27297,7 +27561,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127147",
         "source_api": "Crossref",
@@ -28021,7 +28285,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127296",
         "source_api": "Crossref",
@@ -28100,7 +28364,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127309",
         "source_api": "Crossref",
@@ -28711,7 +28975,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127143",
         "source_api": "Crossref",
@@ -29049,7 +29313,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127327",
         "source_api": "Crossref",
@@ -29469,7 +29733,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127295",
         "source_api": "Crossref",
@@ -29711,7 +29975,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127335",
         "source_api": "Crossref",
@@ -30381,7 +30645,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127080",
         "source_api": "Crossref",
@@ -30464,7 +30728,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127149",
         "source_api": "Crossref",
@@ -30502,7 +30766,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127410",
         "source_api": "Crossref",
@@ -30541,7 +30805,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127229",
         "source_api": "Crossref",
@@ -30917,7 +31181,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127055",
         "source_api": "Crossref",
@@ -31647,7 +31911,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127083",
         "source_api": "Crossref",
@@ -32198,7 +32462,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127203",
         "source_api": "Crossref",
@@ -32240,7 +32504,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127221",
         "source_api": "Crossref",
@@ -33041,7 +33305,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127317",
         "source_api": "Crossref",
@@ -33082,7 +33346,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127145",
         "source_api": "Crossref",
@@ -33595,7 +33859,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127385",
         "source_api": "Crossref",
@@ -33816,7 +34080,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127200",
         "source_api": "Crossref",
@@ -34972,7 +35236,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127408",
         "source_api": "Crossref",
@@ -35015,7 +35279,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127151",
         "source_api": "Crossref",
@@ -35252,7 +35516,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127158",
         "source_api": "Crossref",
@@ -35514,7 +35778,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127185",
         "source_api": "Crossref",
@@ -35708,7 +35972,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.126897",
         "source_api": "Crossref",
@@ -35939,7 +36203,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127268",
         "source_api": "Crossref",
@@ -36557,7 +36821,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127114",
         "source_api": "Crossref",
@@ -37534,7 +37798,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127276",
         "source_api": "Crossref",
@@ -38929,7 +39193,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127234",
         "source_api": "Crossref",
@@ -39604,7 +39868,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127318",
         "source_api": "Crossref",
@@ -40488,7 +40752,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127418",
         "source_api": "Crossref",
@@ -40570,7 +40834,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127380",
         "source_api": "Crossref",
@@ -40879,7 +41143,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127110",
         "source_api": "Crossref",
@@ -41277,7 +41541,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127322",
         "source_api": "Crossref",
@@ -41973,7 +42237,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127257",
         "source_api": "Crossref",
@@ -42050,7 +42314,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127251",
         "source_api": "Crossref",
@@ -42715,7 +42979,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127398",
         "source_api": "Crossref",
@@ -45975,7 +46239,7 @@
         "重大水工程与生态韧性"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127273",
         "source_api": "Crossref",
@@ -48778,7 +49042,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127159",
         "source_api": "Crossref",
@@ -49736,7 +50000,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127057",
         "source_api": "Crossref",
@@ -50654,7 +50918,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127349",
         "source_api": "Crossref",
@@ -51140,7 +51404,7 @@
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127169",
         "source_api": "Crossref",
@@ -52757,7 +53021,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127344",
         "source_api": "Crossref",
@@ -55112,7 +55376,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127279",
         "source_api": "Crossref",
@@ -55331,7 +55595,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127303",
         "source_api": "Crossref",
@@ -55446,7 +55710,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "metadata": {
         "doi": "10.1016/j.watres.2026.127406",
         "source_api": "Crossref",
@@ -71927,11 +72191,305 @@
         }
       ],
       "new": 7
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T15:08:00+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 13,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 5,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 18,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 162,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 195,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 13,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 43,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 33,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 140,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 27,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 29,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 54,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 16,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 17,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 63,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 36,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 69,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 30,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 41,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 7
     }
   ],
   "latest": {
     "date": "2026-12-19",
-    "checked_at": "2026-12-19T00:29:53+00:00",
+    "checked_at": "2026-12-19T15:08:00+00:00",
     "sources": [
       {
         "source": "Nature",
@@ -71977,15 +72535,15 @@
       },
       {
         "source": "Water Research",
-        "status": "warning",
-        "matched": 75,
+        "status": "ok",
+        "matched": 162,
         "new": 0,
-        "note": "已扫描395条，达到本轮分页上限或来源结果不完整"
+        "note": ""
       },
       {
         "source": "Journal of Hydrology",
         "status": "ok",
-        "matched": 193,
+        "matched": 195,
         "new": 2,
         "note": ""
       },
@@ -72000,7 +72558,7 @@
         "source": "Environmental Research Letters",
         "status": "ok",
         "matched": 43,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -72013,15 +72571,15 @@
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
-        "matched": 139,
+        "matched": 140,
         "new": 1,
         "note": ""
       },
       {
         "source": "Global Environmental Change",
         "status": "ok",
-        "matched": 25,
-        "new": 0,
+        "matched": 27,
+        "new": 2,
         "note": ""
       },
       {
@@ -72034,8 +72592,8 @@
       {
         "source": "Nature Communications",
         "status": "ok",
-        "matched": 53,
-        "new": 3,
+        "matched": 54,
+        "new": 1,
         "note": ""
       },
       {
@@ -72112,7 +72670,7 @@
         "source": "生态环境部新闻发布",
         "status": "ok",
         "matched": 41,
-        "new": 0,
+        "new": 1,
         "note": ""
       },
       {
