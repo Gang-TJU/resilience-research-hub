@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "6efd378a53b45f6ea8a0f4fa",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Multi-timescale investigation of compound flood potential from extreme surges and river discharges in the U.S. coastal estuaries",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137061",
+      "date": "2026-12",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137061",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Md Mamunur Rashid",
+          "Hamed Moftakhari",
+          "Hamid Moradkhani"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 40,
+      "matched_phrases": [
+        "compound flood"
+      ]
+    },
+    {
+      "id": "f796cb3cb5588c9794ecf900",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Dam, irrigation, and climate change effects on Australia’s Murrumbidgee River",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137065",
+      "date": "2026-12",
+      "topics": [
+        "水—能源—粮食协同安全",
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137065",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Jan Kreibich",
+          "William Glamore",
+          "Hongxing Zheng",
+          "Francis H.S. Chiew",
+          "Rene Woods",
+          "Jamie Woods",
+          "Gilad Bino",
+          "Richard T. Kingsford"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "http://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ]
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
       "id": "5d96a342b60bca6ace36f40e",
       "type": "文献",
       "source": "Journal of Environmental Management",
@@ -39,6 +119,93 @@
         ]
       },
       "relevance": 30,
+      "matched_phrases": []
+    },
+    {
+      "id": "0ab7ab264547fa66c02af30b",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "How can plant communities be configured in urban wetland parks to support bird and soil bacterial diversity through zone-based management?",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131719",
+      "date": "2027-01",
+      "topics": [
+        "城市生态与气候健康",
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131719",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Yaou Ji",
+          "Di Zhang",
+          "Qianqian Sheng",
+          "Ying Chen",
+          "Xin Chang",
+          "Zunling Zhu",
+          "Zhengwei Huang",
+          "Ling Jiang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
+      "id": "e5a06fe1be7b323b02dcfcb0",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Policy analysis and recommendations for air pollution control in small- and medium-sized cities of China: A case study of Heze",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131697",
+      "date": "2027-01",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131697",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Xianmang Xu",
+          "Wenke Jin",
+          "Lei Sun",
+          "Chao Zhu",
+          "Ran Zhang",
+          "Pengtao Sun",
+          "Kun Liu",
+          "Yanchao Yin"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
       "matched_phrases": []
     },
     {
@@ -87,6 +254,79 @@
           "Zhaobo Chen",
           "Zihan Wang",
           "Pengcheng Zhang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "8b5e1083fa47ece048d03855",
+      "type": "文献",
+      "source": "Ecological Economics",
+      "title": "Tax the rich as a mitigation strategy? Modelling of climate, social, and macroeconomic effects for Sweden",
+      "url": "https://doi.org/10.1016/j.ecolecon.2026.109367",
+      "date": "2027-04",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.ecolecon.2026.109367",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-04",
+        "reported_date": "2027-04",
+        "future_date": true,
+        "authors": [
+          "Jens Ergon",
+          "Markus Larsson",
+          "Göran Finnveden",
+          "An Vu"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "http://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "7ef5b4fb1624f556f429cf10",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "A generalized ReLU-based synthetic sample generation method for AI-driven citywide flood forecasting",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137081",
+      "date": "2026-12",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137081",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "A.R. YUAN",
+          "Joseph H.W. LEE",
+          "J.Q. LI"
         ],
         "license_urls": [
           "https://www.elsevier.com/tdm/userlicense/1.0/",
@@ -174,6 +414,25 @@
       "matched_phrases": []
     },
     {
+      "id": "55872104ab09bd2cdb8258c4",
+      "type": "新闻",
+      "source": "生态环境部新闻发布",
+      "title": "生态环境部关于2026年12月14日拟作出的建设项目生态环境影响评价文件审批意见的公示（核与辐射）",
+      "url": "https://www.mee.gov.cn/ywdt/gsgg/gongshi/wqgs_1/202612/t20261216_1189596.shtml",
+      "date": null,
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "url_date_hint": "2026-12-16",
+        "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "4bf89d8a77be0c8346e7a627",
       "type": "文献",
       "source": "Environmental Science & Technology",
@@ -209,6 +468,46 @@
       "matched_phrases": []
     },
     {
+      "id": "27d4c8262faacb4708edf6b0",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "Contrasting effects of vermicompost substitution levels on rice yield and microbial dynamics under site-specific nutrient management",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131702",
+      "date": "2027-01",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131702",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Xiang Zou",
+          "Bo Yi",
+          "Ahmed A.A. Aioub",
+          "Jiuwei Song",
+          "Qichun Zhang"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "1a0fc8d768f8e25cc6c0744d",
       "type": "文献",
       "source": "Earth System Science Data",
@@ -235,6 +534,44 @@
         ],
         "license_urls": [
           "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "18eb93572a17efee83594017",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "The maturity of responsible management entities of decentralized wastewater infrastructure: A conceptual framework",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131585",
+      "date": "2027-01",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131585",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Shima Nikkhou",
+          "Amal Bakchan"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "http://www.elsevier.com/open-access/userlicense/1.0/",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
         ]
       },
       "relevance": 25,
@@ -1827,7 +2164,7 @@
       "source": "Journal of Hydrology",
       "title": "Compact signal-level fusion of frozen regional priors with concurrent gauge observations for monthly streamflow estimation in partially gauged networks",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137053",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "重大水工程与生态韧性"
       ],
@@ -1838,9 +2175,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Mingrui Chen",
           "Bin Yong",
@@ -1940,7 +2277,7 @@
       "source": "Journal of Hydrology",
       "title": "Hydrologic utility of satellite precipitation products in large-sample deep learning streamflow simulation",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137047",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "重大水工程与生态韧性"
       ],
@@ -1951,9 +2288,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Han Meng",
           "Guoqiang Tang",
@@ -77065,18 +77402,312 @@
         }
       ],
       "new": 8
+    },
+    {
+      "date": "2026-12-24",
+      "checked_at": "2026-12-24T01:28:42+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "The read operation timed out"
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 20,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 167,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 208,
+          "new": 3,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 12,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 42,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "warning",
+          "matched": 31,
+          "new": 0,
+          "note": "已扫描38条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 155,
+          "new": 4,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 27,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 23,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "warning",
+          "matched": 39,
+          "new": 0,
+          "note": "已扫描790条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 15,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "The read operation timed out"
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 63,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "The read operation timed out"
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 0,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 73,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 26,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 45,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 9
     }
   ],
   "latest": {
     "date": "2026-12-24",
-    "checked_at": "2026-12-23T16:49:32+00:00",
+    "checked_at": "2026-12-24T01:28:42+00:00",
     "sources": [
       {
         "source": "Nature",
-        "status": "ok",
-        "matched": 13,
+        "status": "failed",
+        "matched": 0,
         "new": 0,
-        "note": ""
+        "note": "The read operation timed out"
       },
       {
         "source": "Science",
@@ -77110,21 +77741,21 @@
         "source": "Water Resources Research",
         "status": "ok",
         "matched": 20,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Water Research",
         "status": "ok",
         "matched": 167,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Journal of Hydrology",
         "status": "ok",
-        "matched": 205,
-        "new": 0,
+        "matched": 208,
+        "new": 3,
         "note": ""
       },
       {
@@ -77143,16 +77774,16 @@
       },
       {
         "source": "Ecosystem Services",
-        "status": "ok",
-        "matched": 33,
+        "status": "warning",
+        "matched": 31,
         "new": 0,
-        "note": ""
+        "note": "已扫描38条，达到本轮分页上限或来源结果不完整"
       },
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
-        "matched": 151,
-        "new": 3,
+        "matched": 155,
+        "new": 4,
         "note": ""
       },
       {
@@ -77165,16 +77796,16 @@
       {
         "source": "Scientific Data",
         "status": "ok",
-        "matched": 25,
+        "matched": 23,
         "new": 0,
         "note": ""
       },
       {
         "source": "Nature Communications",
-        "status": "ok",
-        "matched": 58,
+        "status": "warning",
+        "matched": 39,
         "new": 0,
-        "note": ""
+        "note": "已扫描790条，达到本轮分页上限或来源结果不完整"
       },
       {
         "source": "Science Advances",
@@ -77185,10 +77816,10 @@
       },
       {
         "source": "PNAS",
-        "status": "ok",
-        "matched": 19,
+        "status": "failed",
+        "matched": 0,
         "new": 0,
-        "note": ""
+        "note": "The read operation timed out"
       },
       {
         "source": "Landscape and Urban Planning",
@@ -77199,10 +77830,10 @@
       },
       {
         "source": "Environmental Science & Technology",
-        "status": "ok",
-        "matched": 37,
-        "new": 1,
-        "note": ""
+        "status": "failed",
+        "matched": 0,
+        "new": 0,
+        "note": "The read operation timed out"
       },
       {
         "source": "Nature Geoscience",
@@ -77214,15 +77845,15 @@
       {
         "source": "Earth System Science Data",
         "status": "ok",
-        "matched": 8,
-        "new": 1,
+        "matched": 7,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Ecological Economics",
         "status": "ok",
-        "matched": 72,
-        "new": 0,
+        "matched": 73,
+        "new": 1,
         "note": ""
       },
       {
@@ -77359,7 +77990,7 @@
         "note": ""
       }
     ],
-    "new": 8
+    "new": 9
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
