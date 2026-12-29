@@ -42,6 +42,51 @@
       ]
     },
     {
+      "id": "2b8cfe266cf34dd121188f0e",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Extracting reservoir operating rules under limited operational information: physics-constrained neural-symbolic distillation from flow records",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.136940",
+      "date": "2026-12",
+      "topics": [
+        "重大水工程与生态韧性"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.136940",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Jingzhe Liu",
+          "Jiaqi Zhai",
+          "Haihong Li",
+          "Jing Zhao",
+          "Huanyu Chang",
+          "Hongkang Zhang",
+          "Jincheng Liu",
+          "Fan He"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 40,
+      "matched_phrases": [
+        "reservoir"
+      ]
+    },
+    {
       "id": "1e57660da2d49763af76aea3",
       "type": "文献",
       "source": "Water Research",
@@ -130,6 +175,115 @@
       "matched_phrases": []
     },
     {
+      "id": "3d97c90ff5d289fb094aca09",
+      "type": "文献",
+      "source": "PNAS",
+      "title": "Concurrent risks of heat stress and multipollutant exposure",
+      "url": "https://doi.org/10.1073/pnas.2622936123",
+      "date": "2026-12-28",
+      "topics": [
+        "自然灾害风险治理",
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1073/pnas.2622936123",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-28",
+        "issue_date": "2027-01-12",
+        "reported_date": "2026-12-28",
+        "future_date": false,
+        "authors": [
+          "Yixin Li",
+          "Lijun Zhao",
+          "Yuhan Wang",
+          "Yuan Wang",
+          "Erik R. Nielsen",
+          "Bianca Aridjis-Olivos",
+          "Jiayun Zhao",
+          "Veronica Kowalewski"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ]
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
+      "id": "fce28026349517bfc238fabd",
+      "type": "文献",
+      "source": "PNAS",
+      "title": "PA–PHOT–HSFA2 module couples blue-light and lipid signaling to mediate heat stress memory in plants",
+      "url": "https://doi.org/10.1073/pnas.2616679124",
+      "date": "2026-12-28",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1073/pnas.2616679124",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-28",
+        "issue_date": "2027-01-05",
+        "reported_date": "2026-12-28",
+        "future_date": false,
+        "authors": [
+          "Shifeng Wu",
+          "Jing Li",
+          "Zhiyuan Tian",
+          "Kun Wang",
+          "Yang Xu",
+          "Xiaoyan Zhang",
+          "Shuhua Yang",
+          "Yanglin Ding"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "d66b594cb007461e277b25b6",
+      "type": "文献",
+      "source": "PNAS",
+      "title": "Testing Darwin’s conundrum and the assembly of urban faunal communities",
+      "url": "https://doi.org/10.1073/pnas.2632806124",
+      "date": "2026-12-28",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1073/pnas.2632806124",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-28",
+        "issue_date": "2027-01-05",
+        "reported_date": "2026-12-28",
+        "future_date": false,
+        "authors": [
+          "James Richardson",
+          "Alexander C. Lees",
+          "Eliot T. Miller",
+          "Emma Coulthard",
+          "Stuart Marsden"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "a09f2a6b2b827bd3891bfbeb",
       "type": "文献",
       "source": "Environmental Science & Technology",
@@ -169,6 +323,42 @@
       "matched_phrases": []
     },
     {
+      "id": "86f362b121caa67197f5d823",
+      "type": "文献",
+      "source": "Environmental Science & Technology",
+      "title": "Addressing Microbial Risks from Recreational Beach Sand through Beach Sand Quality Benchmark Values",
+      "url": "https://doi.org/10.1021/acs.est.6c11895",
+      "date": "2026-12-28",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1021/acs.est.6c11895",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-28",
+        "issue_date": null,
+        "reported_date": "2026-12-28",
+        "future_date": false,
+        "authors": [
+          "Tomoyuki Shibata",
+          "Silvia Monteiro",
+          "Ricardo Santos",
+          "João Brandão",
+          "Helena M. Solo-Gabriele"
+        ],
+        "license_urls": [
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-045"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "4e5948ede43733eae21ca4db",
       "type": "新闻",
       "source": "生态环境部新闻发布",
@@ -183,6 +373,37 @@
       "metadata": {
         "url_date_hint": "2026-12-28",
         "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "3010c24fe7e3cd0f250b713c",
+      "type": "文献",
+      "source": "PNAS",
+      "title": "Nutritional homeostasis beyond the individual: How fungus-farming ants cope with ecological resource variability",
+      "url": "https://doi.org/10.1073/pnas.2639335124",
+      "date": "2026-12-28",
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1073/pnas.2639335124",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-28",
+        "issue_date": "2027-01-05",
+        "reported_date": "2026-12-28",
+        "future_date": false,
+        "authors": [
+          "David Raubenheimer",
+          "Stephen J. Simpson"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+        ]
       },
       "relevance": 25,
       "matched_phrases": []
@@ -240,6 +461,42 @@
           "https://www.elsevier.com/tdm/userlicense/1.0/",
           "https://www.elsevier.com/legal/tdmrep-license",
           "http://creativecommons.org/licenses/by/4.0/"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "220c894b8b3a8c17e4e58387",
+      "type": "文献",
+      "source": "PNAS",
+      "title": "Tipping points and emergent phases of species diversity in mutualistic ecological networks under global warming",
+      "url": "https://doi.org/10.1073/pnas.2611137123",
+      "date": "2026-12-28",
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "metadata": {
+        "doi": "10.1073/pnas.2611137123",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-28",
+        "issue_date": "2027-01-05",
+        "reported_date": "2026-12-28",
+        "future_date": false,
+        "authors": [
+          "Yongzheng Sun",
+          "Jiayi Wang",
+          "Man Qi",
+          "Guanghui Wen",
+          "Wei Lin",
+          "Roberto Salguero-Gómez",
+          "Philip K. Maini"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
         ]
       },
       "relevance": 25,
@@ -2690,7 +2947,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80835-8",
         "source_api": "Crossref",
@@ -2788,7 +3045,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-79087-3",
         "source_api": "Crossref",
@@ -3190,7 +3447,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80482-z",
         "source_api": "Crossref",
@@ -3228,7 +3485,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80420-z",
         "source_api": "Crossref",
@@ -3459,7 +3716,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-79616-0",
         "source_api": "Crossref",
@@ -3497,7 +3754,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-81346-2",
         "source_api": "Crossref",
@@ -3678,7 +3935,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80419-6",
         "source_api": "Crossref",
@@ -3772,7 +4029,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80259-4",
         "source_api": "Crossref",
@@ -3810,7 +4067,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-81273-2",
         "source_api": "Crossref",
@@ -4085,7 +4342,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80490-z",
         "source_api": "Crossref",
@@ -4506,7 +4763,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-79921-8",
         "source_api": "Crossref",
@@ -4704,7 +4961,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-79226-w",
         "source_api": "Crossref",
@@ -4737,7 +4994,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-81269-y",
         "source_api": "Crossref",
@@ -4794,7 +5051,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80621-6",
         "source_api": "Crossref",
@@ -4980,7 +5237,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80069-8",
         "source_api": "Crossref",
@@ -5017,7 +5274,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80592-8",
         "source_api": "Crossref",
@@ -5417,7 +5674,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-81280-3",
         "source_api": "Crossref",
@@ -5833,7 +6090,7 @@
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80168-6",
         "source_api": "Crossref",
@@ -6146,7 +6403,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80562-0",
         "source_api": "Crossref",
@@ -6476,7 +6733,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80696-1",
         "source_api": "Crossref",
@@ -6532,7 +6789,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-79345-4",
         "source_api": "Crossref",
@@ -6840,7 +7097,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-79709-w",
         "source_api": "Crossref",
@@ -7056,7 +7313,7 @@
         "公共资源与治理"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-81092-5",
         "source_api": "Crossref",
@@ -7324,7 +7581,7 @@
         "城市生态与气候健康"
       ],
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "metadata": {
         "doi": "10.1038/s41467-026-80515-7",
         "source_api": "Crossref",
@@ -82064,11 +82321,305 @@
         }
       ],
       "new": 9
+    },
+    {
+      "date": "2026-12-29",
+      "checked_at": "2026-12-29T03:42:15+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 5,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 15,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "warning",
+          "matched": 35,
+          "new": 0,
+          "note": "已扫描194条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "warning",
+          "matched": 214,
+          "new": 1,
+          "note": "已扫描453条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 8,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 37,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 33,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 169,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 28,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 16,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 53,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "warning",
+          "matched": 9,
+          "new": 0,
+          "note": "已扫描185条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 18,
+          "new": 5,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 64,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 30,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 0,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 5,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 76,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 14,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 47,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 7
     }
   ],
   "latest": {
     "date": "2026-12-29",
-    "checked_at": "2026-12-28T20:16:40+00:00",
+    "checked_at": "2026-12-29T03:42:15+00:00",
     "sources": [
       {
         "source": "Nature",
@@ -82108,23 +82659,23 @@
       {
         "source": "Water Resources Research",
         "status": "ok",
-        "matched": 17,
+        "matched": 15,
         "new": 0,
         "note": ""
       },
       {
         "source": "Water Research",
-        "status": "ok",
-        "matched": 169,
-        "new": 1,
-        "note": ""
+        "status": "warning",
+        "matched": 35,
+        "new": 0,
+        "note": "已扫描194条，达到本轮分页上限或来源结果不完整"
       },
       {
         "source": "Journal of Hydrology",
-        "status": "ok",
-        "matched": 215,
-        "new": 0,
-        "note": ""
+        "status": "warning",
+        "matched": 214,
+        "new": 1,
+        "note": "已扫描453条，达到本轮分页上限或来源结果不完整"
       },
       {
         "source": "Hydrology and Earth System Sciences",
@@ -82151,7 +82702,7 @@
         "source": "Journal of Environmental Management",
         "status": "ok",
         "matched": 169,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -82164,29 +82715,29 @@
       {
         "source": "Scientific Data",
         "status": "ok",
-        "matched": 18,
+        "matched": 16,
         "new": 0,
         "note": ""
       },
       {
         "source": "Nature Communications",
-        "status": "warning",
-        "matched": 30,
-        "new": 0,
-        "note": "已扫描590条，达到本轮分页上限或来源结果不完整"
-      },
-      {
-        "source": "Science Advances",
         "status": "ok",
-        "matched": 9,
+        "matched": 53,
         "new": 0,
         "note": ""
       },
       {
+        "source": "Science Advances",
+        "status": "warning",
+        "matched": 9,
+        "new": 0,
+        "note": "已扫描185条，达到本轮分页上限或来源结果不完整"
+      },
+      {
         "source": "PNAS",
         "status": "ok",
-        "matched": 13,
-        "new": 0,
+        "matched": 18,
+        "new": 5,
         "note": ""
       },
       {
@@ -82199,8 +82750,8 @@
       {
         "source": "Environmental Science & Technology",
         "status": "ok",
-        "matched": 29,
-        "new": 2,
+        "matched": 30,
+        "new": 1,
         "note": ""
       },
       {
@@ -82221,7 +82772,7 @@
         "source": "Ecological Economics",
         "status": "ok",
         "matched": 76,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -82249,7 +82800,7 @@
         "source": "生态环境部新闻发布",
         "status": "ok",
         "matched": 47,
-        "new": 3,
+        "new": 0,
         "note": ""
       },
       {
@@ -82358,7 +82909,7 @@
         "note": ""
       }
     ],
-    "new": 9
+    "new": 7
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
