@@ -86,6 +86,358 @@
       ]
     },
     {
+      "id": "4ce714ecb38c635c291b18f3",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Process based characterization of hydrological regimes using information theoretic descriptors of precipitation to streamflow information flow",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137109",
+      "date": "2026-12",
+      "topics": [
+        "重大水工程与生态韧性"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137109",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Siva Sai Syam Nandikanti",
+          "Borigorla Venkata Sai Jeevani",
+          "Maheswaran Rathinasamy"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 40,
+      "matched_phrases": [
+        "streamflow"
+      ]
+    },
+    {
+      "id": "b5453af689070f38a1987f64",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A monthly 250 m Vegetation Drought Resistance Index (VDRI) dataset for China from 2000 to 2022",
+      "url": "https://doi.org/10.1038/s41597-026-08403-9",
+      "date": "2026-12-30",
+      "topics": [
+        "自然灾害风险治理",
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08403-9",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Jinyang Wang",
+          "Zhenfeng Shao",
+          "Peng Fu",
+          "Jiahui Chang",
+          "Menghao Du",
+          "Shuzhe Huang",
+          "Zhuohong Li",
+          "Fei Yang"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 30,
+      "matched_phrases": []
+    },
+    {
+      "id": "fd3943fa7539877e1f7f7fd1",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Distinct hydrochemical dimensions reveal contrasting salinization pathways and seasonal variability in coastal wetland groundwater",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137107",
+      "date": "2026-12",
+      "topics": [
+        "水—能源—粮食协同安全"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137107",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Wenhong Wang",
+          "Yonggen Zhang",
+          "Guohua Hou",
+          "Wei Guo",
+          "Wenjing Qin",
+          "Jinli Ou",
+          "Yanfang Wang",
+          "Lutz Weihermüller"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "d839e674e7e90bce75c3df05",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "CCF Database: A Machine-Learning-Annotated Corpus of 283,964 Canadian Climate Articles (1978–2026)",
+      "url": "https://doi.org/10.1038/s41597-026-08330-9",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08330-9",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Antoine Claude Lemor",
+          "Alizée Pillod",
+          "Matthew Taylor",
+          "Richard Nadeau"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "cdfe399020b4da17046672b7",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "Quasi-global, land-only, high-resolution and spatially averaged climate variables from downscaled CMIP6 models for climate impact research",
+      "url": "https://doi.org/10.1038/s41597-026-08529-w",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08529-w",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Sally Jahn",
+          "Katy A M Gaythorpe",
+          "Ilaria Dorigatti",
+          "Peter Winskill",
+          "Wes Hinsley",
+          "Caroline M Wainwright",
+          "Ralf Toumi",
+          "Neil M Ferguson"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "c1d4411e424ebd05ca3df399",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A bias-corrected & downscaled massive ensemble to diagnose uncertainty in climate impact projections",
+      "url": "https://doi.org/10.1038/s41597-026-08391-w",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08391-w",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Kevin Schwarzwald",
+          "Nathan Lenssen",
+          "Radley M. Horton",
+          "Gernot Wagner"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "bb89d82cc719d5044766a080",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A multiyear time series (2012–2022) of river plankton dynamics in a subtropical urbanizing watershed",
+      "url": "https://doi.org/10.1038/s41597-026-07539-y",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-07539-y",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Nisar Ahmad",
+          "Yifan Lu",
+          "Huihuang Chen",
+          "Anqi Luo",
+          "Rehman Ali",
+          "Xue Yan",
+          "Kexin Ren",
+          "Shuzhen Li"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "b9bdd73d3ab7de8f569b204d",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "HydroQGNN: A quantum-inspired graph neural network with mamba temporal encoding for multi-day flood forecasting",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137111",
+      "date": "2026-12",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137111",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Lingdong Guo",
+          "Hua Chai",
+          "Zhenduo Zhu",
+          "Yijia Liu",
+          "Wenlong Zhang",
+          "Jianguo Cheng",
+          "Aizhong Hou",
+          "Xudong Fu"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "944323165f8b2c0e464ba58d",
+      "type": "文献",
+      "source": "Journal of Hydrology",
+      "title": "Enhancing SMOS soil moisture and L-VOD retrievals over tropical forests by integrating spatio-temporal dynamic vegetation scattering albedo",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137110",
+      "date": "2026-12",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1016/j.jhydrol.2026.137110",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2026-12",
+        "reported_date": "2026-12",
+        "future_date": false,
+        "authors": [
+          "Yuqing Liu",
+          "Xiaojun Li",
+          "Philippe Ciais",
+          "Eric Cosio",
+          "Frédéric Frappart",
+          "Ardeshir Ebtehaj",
+          "Clément Albergel",
+          "Xiangzhuo Liu"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "8c527a3fba4528907afca894",
       "type": "文献",
       "source": "Water Research",
@@ -123,6 +475,188 @@
           "https://doi.org/10.15223/policy-012",
           "https://doi.org/10.15223/policy-029",
           "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "777200da9e20789992ef4fb8",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "Citizen science dataset of urban heat perception and environmental measurements in outdoor public spaces across climate-vulnerable neighborhoods in the Barcelona metropolitan area",
+      "url": "https://doi.org/10.1038/s41597-026-08186-z",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08186-z",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Ferran Larroya",
+          "Isabelle Bonhoure",
+          "Femke Min",
+          "Josep Perelló"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "64a880f30ca30d9affb52851",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A Hybrid Real and Simulated Multi-modal Dataset of 3D Spatial Environments and Multi-band Wireless Channels for Urban Rail Transit",
+      "url": "https://doi.org/10.1038/s41597-026-08906-5",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08906-5",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Ye Jiang",
+          "Rui Wang",
+          "Xiaoyong Wang",
+          "Yunkuo Chen",
+          "YaTing Wu",
+          "Yichen Feng",
+          "Guoxin Zheng"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "5f8cb50057ef3d79114e2405",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "High temporal-resolution microclimate and photovoltaic power dataset for sustainable rooftop design in subtropical humid city",
+      "url": "https://doi.org/10.1038/s41597-026-08340-7",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08340-7",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Ip Cheng",
+          "Liutao Chen",
+          "Haoran Chang",
+          "Zinan Lin",
+          "Mengying Li",
+          "Zhe Wang"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0",
+          "https://creativecommons.org/licenses/by-nc-nd/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "4aee4a1c2ba1dee3b8ec42e8",
+      "type": "文献",
+      "source": "Journal of Environmental Management",
+      "title": "A new data-driven framework for operationalising complexity in contaminated-site management",
+      "url": "https://doi.org/10.1016/j.jenvman.2026.131709",
+      "date": "2027-01",
+      "topics": [
+        "公共资源与治理"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1016/j.jenvman.2026.131709",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01",
+        "reported_date": "2027-01",
+        "future_date": true,
+        "authors": [
+          "Nouha Samlani",
+          "Cristina Deperon Maluf",
+          "Reginaldo Bertolo",
+          "Tannaz Pak"
+        ],
+        "license_urls": [
+          "https://www.elsevier.com/tdm/userlicense/1.0/",
+          "https://www.elsevier.com/legal/tdmrep-license",
+          "https://doi.org/10.15223/policy-017",
+          "https://doi.org/10.15223/policy-037",
+          "https://doi.org/10.15223/policy-012",
+          "https://doi.org/10.15223/policy-029",
+          "https://doi.org/10.15223/policy-004"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "4500906e7954f34c1b9cbeb0",
+      "type": "文献",
+      "source": "PNAS",
+      "title": "The forecast horizon of biodiversity predictions for effective conservation planning and protection",
+      "url": "https://doi.org/10.1073/pnas.2526526124",
+      "date": "2026-12-29",
+      "topics": [
+        "生态系统服务与价值实现"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1073/pnas.2526526124",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-29",
+        "issue_date": "2027-01-05",
+        "reported_date": "2026-12-29",
+        "future_date": false,
+        "authors": [
+          "Marcel Montanyès",
+          "Benjamin Weigel",
+          "Federico Maioli",
+          "Gleb Tikhonov",
+          "P. Daniël van Denderen",
+          "Otso Ovaskainen",
+          "Martin Lindegren"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by-nc-nd/4.0/"
         ]
       },
       "relevance": 25,
@@ -170,6 +704,78 @@
       "matched_phrases": []
     },
     {
+      "id": "269d0152e1b2f94c52cd612f",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "The Encanto Neighborhood Field Experiments Dataset: Land–Atmosphere Interactions in Urban Phoenix",
+      "url": "https://doi.org/10.1038/s41597-026-08464-w",
+      "date": "2026-12-30",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08464-w",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Katia Lamer",
+          "Edwin V. Davis",
+          "Zackary Mages",
+          "Nidia E. Rojas-Robles",
+          "Enrique R. Vivoni",
+          "Maria Cadeddu",
+          "Zhaocheng Wang",
+          "Khayrun N. Mitu"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "1d21791fc9033b7b45ec5b5f",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "A high-resolution global flood susceptibility dataset derived from multi-source earth observation and geospatial data",
+      "url": "https://doi.org/10.1038/s41597-026-08338-1",
+      "date": "2026-12-30",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08338-1",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Mirza Waleed",
+          "Muhammad Sajjad",
+          "Sami G. Al-Ghamdi",
+          "Meng Gao"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "0db23e28108ee32a4137c376",
       "type": "新闻",
       "source": "生态环境部新闻发布",
@@ -184,6 +790,40 @@
       "metadata": {
         "url_date_hint": "2026-12-29",
         "date_type": "URL日期线索，非核实发布日期"
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "08ba91456c7e4720b8960900",
+      "type": "文献",
+      "source": "Scientific Data",
+      "title": "PRIME-CVD: Paired Synthetic Cohort and Structured EMR-Style Data Assets for Education in Cardiovascular Risk Modelling",
+      "url": "https://doi.org/10.1038/s41597-026-08352-3",
+      "date": "2026-12-30",
+      "topics": [
+        "自然灾害风险治理"
+      ],
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "metadata": {
+        "doi": "10.1038/s41597-026-08352-3",
+        "source_api": "Crossref",
+        "date_type": "published-online",
+        "online_date": "2026-12-30",
+        "issue_date": null,
+        "reported_date": "2026-12-30",
+        "future_date": false,
+        "authors": [
+          "Nicholas I-Hsien Kuo",
+          "Marzia Hoque Tania",
+          "Blanca Gallego",
+          "Louisa R. Jorm"
+        ],
+        "license_urls": [
+          "https://creativecommons.org/licenses/by/4.0",
+          "https://creativecommons.org/licenses/by/4.0"
+        ]
       },
       "relevance": 25,
       "matched_phrases": []
@@ -1110,7 +1750,7 @@
       "source": "Journal of Hydrology",
       "title": "Assessing irrigation scheme representation, performance, and physical realism in urban land surface modeling",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137094",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "水—能源—粮食协同安全",
         "城市生态与气候健康"
@@ -1122,9 +1762,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Wenzong Dong",
           "Hua Yuan",
@@ -1831,9 +2471,9 @@
       "id": "e2c303ec47b20e91a441f62a",
       "type": "文献",
       "source": "Journal of Hydrology",
-      "title": "Two-step lumped modelling framework for hydrodynamic characterisation and operational forecasting of an underground flooded mine: Application to the gardanne lignite mine",
+      "title": "Two-step lumped modelling framework for hydrodynamic characterisation and operational forecasting of an underground flooded mine: Application to the Gardanne lignite mine",
       "url": "https://doi.org/10.1016/j.jhydrol.2026.137063",
-      "date": "2026-12",
+      "date": "2027-03",
       "topics": [
         "自然灾害风险治理"
       ],
@@ -1844,9 +2484,9 @@
         "source_api": "Crossref",
         "date_type": "published",
         "online_date": null,
-        "issue_date": "2026-12",
-        "reported_date": "2026-12",
-        "future_date": false,
+        "issue_date": "2027-03",
+        "reported_date": "2027-03",
+        "future_date": true,
         "authors": [
           "Bastien Morin",
           "Jean-Charles Manceau",
@@ -5685,7 +6325,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-18",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-18",
         "future_date": false,
         "authors": [
@@ -6558,7 +7198,7 @@
       "source": "Scientific Data",
       "title": "A sub-meter urban surface-cover dataset and reusable segmentation model for 50 U.S. cities",
       "url": "https://doi.org/10.1038/s41597-026-09044-8",
-      "date": "2026-12-16",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -6568,9 +7208,9 @@
         "doi": "10.1038/s41597-026-09044-8",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-16",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-16",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Jingyan Huang",
@@ -7594,7 +8234,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-16",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-16",
         "future_date": false,
         "authors": [
@@ -7736,7 +8376,7 @@
       "source": "Scientific Data",
       "title": "A high-resolution dataset of paleo, historical, and future climate for the Italian Peninsula and surrounding islands",
       "url": "https://doi.org/10.1038/s41597-026-09107-w",
-      "date": "2026-12-16",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -7746,9 +8386,9 @@
         "doi": "10.1038/s41597-026-09107-w",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-16",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-16",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Chiara Serafini",
@@ -7890,7 +8530,7 @@
       "source": "Scientific Data",
       "title": "Grassland Biodiversity and Ecosystem Services in the Iberian Peninsula: The Pastus Dataset as a Monitoring Tool in Global Change Studies",
       "url": "https://doi.org/10.1038/s41597-026-08191-2",
-      "date": "2026-12-15",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
@@ -7900,9 +8540,9 @@
         "doi": "10.1038/s41597-026-08191-2",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-15",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-15",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "M.-Teresa Sebastià",
@@ -8015,7 +8655,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-14",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-14",
         "future_date": false,
         "authors": [
@@ -8467,7 +9107,7 @@
       "source": "Scientific Data",
       "title": "Multi-species emissions inventories for climate modelling of net zero aviation CO2 pathways",
       "url": "https://doi.org/10.1038/s41597-026-09100-3",
-      "date": "2026-12-14",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -8477,9 +9117,9 @@
         "doi": "10.1038/s41597-026-09100-3",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-14",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-14",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Lynnette Dray",
@@ -8550,7 +9190,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-14",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-14",
         "future_date": false,
         "authors": [
@@ -8582,7 +9222,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-15",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-15",
         "future_date": false,
         "authors": [
@@ -8763,7 +9403,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-14",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-14",
         "future_date": false,
         "authors": [
@@ -9156,7 +9796,7 @@
       "source": "Scientific Data",
       "title": "Global Groundwater Stable Water Isotope Dataset",
       "url": "https://doi.org/10.1038/s41597-026-09068-0",
-      "date": "2026-12-14",
+      "date": "2026-12-30",
       "topics": [
         "水—能源—粮食协同安全"
       ],
@@ -9166,9 +9806,9 @@
         "doi": "10.1038/s41597-026-09068-0",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-14",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-14",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Jiangwei Yang",
@@ -9326,7 +9966,7 @@
       "source": "Scientific Data",
       "title": "A bias-adjusted wave dataset of reanalyses, hindcasts and climate projections along the Italian coast",
       "url": "https://doi.org/10.1038/s41597-026-09045-7",
-      "date": "2026-12-14",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -9336,9 +9976,9 @@
         "doi": "10.1038/s41597-026-09045-7",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-14",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-14",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Carolina Codato",
@@ -9363,7 +10003,7 @@
       "source": "Scientific Data",
       "title": "Biodiversity and ecosystem functioning datasets from drying river networks in Europe and South America",
       "url": "https://doi.org/10.1038/s41597-026-09079-x",
-      "date": "2026-12-14",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
@@ -9373,9 +10013,9 @@
         "doi": "10.1038/s41597-026-09079-x",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-14",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-14",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Zoltán Csabai",
@@ -10780,7 +11420,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-11",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-11",
         "future_date": false,
         "authors": [
@@ -12253,7 +12893,7 @@
       "source": "Scientific Data",
       "title": "Comprehensive Climate, Soil, and Management Dataset for Cotton Irrigation in Xinjiang, China",
       "url": "https://doi.org/10.1038/s41597-026-08656-4",
-      "date": "2026-12-10",
+      "date": "2026-12-30",
       "topics": [
         "水—能源—粮食协同安全",
         "城市生态与气候健康",
@@ -12265,9 +12905,9 @@
         "doi": "10.1038/s41597-026-08656-4",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-10",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-10",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Liang He",
@@ -12525,7 +13165,7 @@
       "source": "Scientific Data",
       "title": "Housing-Dimensional Visual Inspection Image Dataset towards Aging Residential Buildings in Chinese Urban Physical Examinations",
       "url": "https://doi.org/10.1038/s41597-026-09049-3",
-      "date": "2026-12-10",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -12535,9 +13175,9 @@
         "doi": "10.1038/s41597-026-09049-3",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-10",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-10",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Qichao Ban",
@@ -13375,7 +14015,7 @@
       "source": "Scientific Data",
       "title": "A comprehensive dataset for assessing vertebrate diversity in Italian urban ecosystems",
       "url": "https://doi.org/10.1038/s41597-026-08784-x",
-      "date": "2026-12-08",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
@@ -13385,9 +14025,9 @@
         "doi": "10.1038/s41597-026-08784-x",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-08",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-08",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Riccardo Alba",
@@ -13651,7 +14291,7 @@
       "source": "Scientific Data",
       "title": "A global dataset of climatic niche grid space for biodiversity",
       "url": "https://doi.org/10.1038/s41597-026-08979-2",
-      "date": "2026-12-08",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
@@ -13661,9 +14301,9 @@
         "doi": "10.1038/s41597-026-08979-2",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-08",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-08",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Ehsan Rahimi",
@@ -13808,7 +14448,7 @@
       "source": "Scientific Data",
       "title": "A large-scale dataset of AI risk incidents from multilingual news with event alignment and multidimensional annotations",
       "url": "https://doi.org/10.1038/s41597-026-08992-5",
-      "date": "2026-12-09",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理"
       ],
@@ -13818,9 +14458,9 @@
         "doi": "10.1038/s41597-026-08992-5",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-09",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-09",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Leihan Zhang",
@@ -14303,7 +14943,7 @@
         "source_api": "Crossref",
         "date_type": "published-online",
         "online_date": "2026-12-07",
-        "issue_date": null,
+        "issue_date": "2026-12-29",
         "reported_date": "2026-12-07",
         "future_date": false,
         "authors": [
@@ -15574,7 +16214,7 @@
       "source": "Scientific Data",
       "title": "A 125-Year Dataset of Chinese Water-Governance Policies with Institutional Hierarchy and Spatial Coverage Attributes (1900–2025)",
       "url": "https://doi.org/10.1038/s41597-026-08993-4",
-      "date": "2026-12-05",
+      "date": "2026-12-30",
       "topics": [
         "公共资源与治理"
       ],
@@ -15584,9 +16224,9 @@
         "doi": "10.1038/s41597-026-08993-4",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-05",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-05",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Xinyue Wang",
@@ -17034,7 +17674,7 @@
       "source": "Scientific Data",
       "title": "A global dataset of experimental cultivation and management practices on ratoon rice cropping system",
       "url": "https://doi.org/10.1038/s41597-026-08965-8",
-      "date": "2026-12-02",
+      "date": "2026-12-30",
       "topics": [
         "公共资源与治理"
       ],
@@ -17044,9 +17684,9 @@
         "doi": "10.1038/s41597-026-08965-8",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-12-02",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-12-02",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Yiqi He",
@@ -19146,19 +19786,19 @@
       "source": "Scientific Data",
       "title": "A Standardised Post-Flood Bridge Survey Dataset of the 2022 Marche Flood",
       "url": "https://doi.org/10.1038/s41597-026-08634-w",
-      "date": "2026-11-28",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08634-w",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-28",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-28",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Eleonora Perugini",
@@ -21230,19 +21870,19 @@
       "source": "Scientific Data",
       "title": "Hydropower Site-level Monthly Availability Data Ensemble for 1950–2100 at Existing and Potential Global Sites",
       "url": "https://doi.org/10.1038/s41597-026-08515-2",
-      "date": "2026-10-31",
+      "date": "2026-12-30",
       "topics": [
         "重大水工程与生态韧性"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08515-2",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-10-31",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-10-31",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "A. F. M. Kamal Chowdhury",
@@ -25517,20 +26157,20 @@
       "source": "Scientific Data",
       "title": "OTTER-NYC: A Minute-Scale Multimodal Dataset for Urban Flood Event Dynamics and Forecasting",
       "url": "https://doi.org/10.1038/s41597-026-08642-w",
-      "date": "2026-11-17",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理",
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08642-w",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-17",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-17",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Seongwon Jin",
@@ -28511,19 +29151,19 @@
       "source": "Scientific Data",
       "title": "A high-resolution, bias-corrected daily CMIP6 climate projection dataset for Canada with derived extremes-relevant indices",
       "url": "https://doi.org/10.1038/s41597-026-08467-7",
-      "date": "2026-11-04",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08467-7",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-04",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-04",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Zuoxiang Bu",
@@ -30009,19 +30649,19 @@
       "source": "Scientific Data",
       "title": "Homogenized monthly climate observations for Mexico with quantified uncertainty, 1961–2017",
       "url": "https://doi.org/10.1038/s41597-026-08718-7",
-      "date": "2026-11-27",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08718-7",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-27",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-27",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "E. Becerra-Acosta",
@@ -34511,19 +35151,19 @@
       "source": "Scientific Data",
       "title": "A cross-sectional psychometric and demographic dataset of adolescents at high-risk for suicide",
       "url": "https://doi.org/10.1038/s41597-026-08566-5",
-      "date": "2026-11-03",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08566-5",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-03",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-03",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "José Manuel Ramírez-Sánchez",
@@ -36375,19 +37015,19 @@
       "source": "Scientific Data",
       "title": "Transcriptome and chromatin accessibility across multiple tissues in largemouth bass (Micropterus salmoides) and Nile tilapia (Oreochromis niloticus) under heat stress",
       "url": "https://doi.org/10.1038/s41597-026-08922-5",
-      "date": "2026-11-24",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08922-5",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-24",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-24",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Guili Song",
@@ -38123,19 +38763,19 @@
       "source": "Scientific Data",
       "title": "A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling",
       "url": "https://doi.org/10.1038/s41597-026-08812-w",
-      "date": "2026-11-18",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08812-w",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-18",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-18",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Sakshi Taori",
@@ -38408,19 +39048,19 @@
       "source": "Scientific Data",
       "title": "Rescue and curation of 1950s biodiversity records from northeastern Atlantic rocky shores",
       "url": "https://doi.org/10.1038/s41597-026-08947-w",
-      "date": "2026-11-26",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08947-w",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-26",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-26",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Ana Luísa Sinde-Mano",
@@ -39344,19 +39984,19 @@
       "source": "Scientific Data",
       "title": "A 40-year zooplankton dataset from the Mediterranean Sea supporting biodiversity and Digital Twin of the Ocean applications",
       "url": "https://doi.org/10.1038/s41597-026-08671-5",
-      "date": "2026-11-13",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08671-5",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-13",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-13",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Iole Di Capua",
@@ -40592,19 +41232,19 @@
       "source": "Scientific Data",
       "title": "Daily fire weather projections for mid- and late-century climate in Canada and the United States",
       "url": "https://doi.org/10.1038/s41597-026-08628-8",
-      "date": "2026-11-11",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08628-8",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-11",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-11",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Dante Castellanos-Acuna",
@@ -43396,19 +44036,19 @@
       "source": "Scientific Data",
       "title": "A global multi-scenario and multi-timescale SPI dataset based on ISIMIP3b climate projections (1985–2100)",
       "url": "https://doi.org/10.1038/s41597-026-08732-9",
-      "date": "2026-11-18",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08732-9",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-18",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-18",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Zhiqing Peng",
@@ -44090,19 +44730,19 @@
       "source": "Scientific Data",
       "title": "Combined data of two monitoring schemes show four decades of biodiversity change: breeding bird survey in Czechia",
       "url": "https://doi.org/10.1038/s41597-026-08600-6",
-      "date": "2026-11-11",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08600-6",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-11",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-11",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Zdeněk Vermouzek",
@@ -44846,19 +45486,19 @@
       "source": "Scientific Data",
       "title": "Panel data on mobility, socio-economic, and political impacts of riverbank erosion and flooding in Bangladesh",
       "url": "https://doi.org/10.1038/s41597-026-08511-6",
-      "date": "2026-11-02",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08511-6",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-02",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-02",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Jan Freihardt",
@@ -45374,19 +46014,19 @@
       "source": "Scientific Data",
       "title": "Temporal biodiversity characterisation of UK freshwater lakes with environmental DNA metabarcoding",
       "url": "https://doi.org/10.1038/s41597-026-08683-1",
-      "date": "2026-11-12",
+      "date": "2026-12-30",
       "topics": [
         "生态系统服务与价值实现"
       ],
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08683-1",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-12",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-12",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Niamh Eastwood",
@@ -48359,20 +48999,20 @@
       "source": "Scientific Data",
       "title": "A geospatial inventory of hydropower and irrigation river barriers in the Nepal Himalayas",
       "url": "https://doi.org/10.1038/s41597-026-08819-3",
-      "date": "2026-11-20",
+      "date": "2026-12-30",
       "topics": [
         "重大水工程与生态韧性",
         "水—能源—粮食协同安全"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08819-3",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-20",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-20",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Sayedeh Sara Sayedi",
@@ -49455,20 +50095,20 @@
       "source": "Scientific Data",
       "title": "CAMELS-IND-Proj: Daily streamflow projections for 472 Peninsular Indian catchments under future climate scenarios",
       "url": "https://doi.org/10.1038/s41597-026-08858-w",
-      "date": "2026-11-20",
+      "date": "2026-12-30",
       "topics": [
         "重大水工程与生态韧性",
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08858-w",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-20",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-20",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Akriti Singh",
@@ -51198,19 +51838,19 @@
       "source": "Scientific Data",
       "title": "Historical Land Use and Contamination Collection of Urban Green Spaces in London, Ontario, Canada",
       "url": "https://doi.org/10.1038/s41597-026-08912-7",
-      "date": "2026-11-24",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08912-7",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-24",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-24",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Sophia G. Slabon",
@@ -56899,19 +57539,19 @@
       "source": "Scientific Data",
       "title": "Event inventory dataset of super drought under global warming",
       "url": "https://doi.org/10.1038/s41597-026-08886-6",
-      "date": "2026-11-23",
+      "date": "2026-12-30",
       "topics": [
         "自然灾害风险治理"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08886-6",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-23",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-23",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Ziqi NIU",
@@ -57799,19 +58439,19 @@
       "source": "Scientific Data",
       "title": "A Multi-scale Local Climate Zone (LCZ) Classification Dataset Covering 188 Cities in China",
       "url": "https://doi.org/10.1038/s41597-026-08654-6",
-      "date": "2026-11-23",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08654-6",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-23",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-23",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Junhua Shu",
@@ -58377,19 +59017,19 @@
       "source": "Scientific Data",
       "title": "Multitemporal UAV multispectral dataset with semantic segmentation and data augmentation for urban mistletoe (Struthanthus interruptus) monitoring",
       "url": "https://doi.org/10.1038/s41597-026-08640-y",
-      "date": "2026-11-20",
+      "date": "2026-12-30",
       "topics": [
         "城市生态与气候健康"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-30",
       "metadata": {
         "doi": "10.1038/s41597-026-08640-y",
         "source_api": "Crossref",
         "date_type": "published-online",
-        "online_date": "2026-11-20",
+        "online_date": "2026-12-30",
         "issue_date": null,
-        "reported_date": "2026-11-20",
+        "reported_date": "2026-12-30",
         "future_date": false,
         "authors": [
           "Paola Andrea Mejia-Zuluaga",
@@ -83105,11 +83745,305 @@
         }
       ],
       "new": 5
+    },
+    {
+      "date": "2026-12-30",
+      "checked_at": "2026-12-30T01:52:16+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 5,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 15,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 170,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 222,
+          "new": 4,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 8,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 37,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 33,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 171,
+          "new": 1,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 28,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "warning",
+          "matched": 49,
+          "new": 11,
+          "note": "已扫描658条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 53,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "warning",
+          "matched": 19,
+          "new": 1,
+          "note": "已扫描392条，达到本轮分页上限或来源结果不完整"
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 64,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 29,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 0,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 5,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 76,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 14,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 43,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 17
     }
   ],
   "latest": {
     "date": "2026-12-30",
-    "checked_at": "2026-12-29T17:29:27+00:00",
+    "checked_at": "2026-12-30T01:52:16+00:00",
     "sources": [
       {
         "source": "Nature",
@@ -83157,14 +84091,14 @@
         "source": "Water Research",
         "status": "ok",
         "matched": 170,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
         "source": "Journal of Hydrology",
         "status": "ok",
-        "matched": 218,
-        "new": 2,
+        "matched": 222,
+        "new": 4,
         "note": ""
       },
       {
@@ -83191,7 +84125,7 @@
       {
         "source": "Journal of Environmental Management",
         "status": "ok",
-        "matched": 170,
+        "matched": 171,
         "new": 1,
         "note": ""
       },
@@ -83204,10 +84138,10 @@
       },
       {
         "source": "Scientific Data",
-        "status": "ok",
-        "matched": 17,
-        "new": 0,
-        "note": ""
+        "status": "warning",
+        "matched": 49,
+        "new": 11,
+        "note": "已扫描658条，达到本轮分页上限或来源结果不完整"
       },
       {
         "source": "Nature Communications",
@@ -83225,10 +84159,10 @@
       },
       {
         "source": "PNAS",
-        "status": "ok",
-        "matched": 18,
-        "new": 0,
-        "note": ""
+        "status": "warning",
+        "matched": 19,
+        "new": 1,
+        "note": "已扫描392条，达到本轮分页上限或来源结果不完整"
       },
       {
         "source": "Landscape and Urban Planning",
@@ -83240,7 +84174,7 @@
       {
         "source": "Environmental Science & Technology",
         "status": "ok",
-        "matched": 30,
+        "matched": 29,
         "new": 0,
         "note": ""
       },
@@ -83290,7 +84224,7 @@
         "source": "生态环境部新闻发布",
         "status": "ok",
         "matched": 43,
-        "new": 1,
+        "new": 0,
         "note": ""
       },
       {
@@ -83399,7 +84333,7 @@
         "note": ""
       }
     ],
-    "new": 5
+    "new": 17
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
