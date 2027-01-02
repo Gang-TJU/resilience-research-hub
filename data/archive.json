@@ -83,6 +83,37 @@
       "matched_phrases": []
     },
     {
+      "id": "96599b691484659ed1fe59c7",
+      "type": "文献",
+      "source": "Science Advances",
+      "title": "Precession dominates hydroclimate variability at the edge of the tropics",
+      "url": "https://doi.org/10.1126/sciadv.aej0236",
+      "date": "2027-01-01",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "metadata": {
+        "doi": "10.1126/sciadv.aej0236",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01-01",
+        "reported_date": "2027-01-01",
+        "future_date": false,
+        "authors": [
+          "Trang T. Tran",
+          "Jessica E. Tierney",
+          "Ann Holbourn",
+          "David S. Battisti"
+        ],
+        "license_urls": []
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
       "id": "7190e12ca0ec3d13a6d4aed0",
       "type": "文献",
       "source": "Environmental Science & Technology",
@@ -117,6 +148,40 @@
           "https://doi.org/10.15223/policy-037",
           "https://doi.org/10.15223/policy-045"
         ]
+      },
+      "relevance": 25,
+      "matched_phrases": []
+    },
+    {
+      "id": "3fb82fc39393ccdbd12afee4",
+      "type": "文献",
+      "source": "Science Advances",
+      "title": "Staged diffusion in urban mobility and its quantum walk characterization",
+      "url": "https://doi.org/10.1126/sciadv.aeh9104",
+      "date": "2027-01-01",
+      "topics": [
+        "城市生态与气候健康"
+      ],
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "metadata": {
+        "doi": "10.1126/sciadv.aeh9104",
+        "source_api": "Crossref",
+        "date_type": "published",
+        "online_date": null,
+        "issue_date": "2027-01-01",
+        "reported_date": "2027-01-01",
+        "future_date": false,
+        "authors": [
+          "Zhaoyuan Yu",
+          "Luojian Tan",
+          "Hongbo Li",
+          "Ruiyun Li",
+          "Teng Zhong",
+          "Changchun Huang",
+          "Linwang Yuan"
+        ],
+        "license_urls": []
       },
       "relevance": 25,
       "matched_phrases": []
@@ -4702,7 +4767,7 @@
         "自然灾害风险治理"
       ],
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-02",
       "metadata": {
         "doi": "10.1038/s41467-026-80835-8",
         "source_api": "Crossref",
@@ -86438,11 +86503,305 @@
         }
       ],
       "new": 3
+    },
+    {
+      "date": "2027-01-02",
+      "checked_at": "2027-01-02T01:58:49+00:00",
+      "sources": [
+        {
+          "source": "Nature",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Water",
+          "status": "ok",
+          "matched": 0,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Sustainability",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Climate Change",
+          "status": "ok",
+          "matched": 5,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Resources Research",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Water Research",
+          "status": "ok",
+          "matched": 148,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Hydrology",
+          "status": "ok",
+          "matched": 141,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Hydrology and Earth System Sciences",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Research Letters",
+          "status": "ok",
+          "matched": 32,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecosystem Services",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Journal of Environmental Management",
+          "status": "ok",
+          "matched": 93,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Global Environmental Change",
+          "status": "ok",
+          "matched": 7,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Scientific Data",
+          "status": "ok",
+          "matched": 49,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Communications",
+          "status": "ok",
+          "matched": 65,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Science Advances",
+          "status": "ok",
+          "matched": 11,
+          "new": 2,
+          "note": ""
+        },
+        {
+          "source": "PNAS",
+          "status": "ok",
+          "matched": 17,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Landscape and Urban Planning",
+          "status": "ok",
+          "matched": 55,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Environmental Science & Technology",
+          "status": "ok",
+          "matched": 24,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Nature Geoscience",
+          "status": "ok",
+          "matched": 0,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Earth System Science Data",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Ecological Economics",
+          "status": "ok",
+          "matched": 61,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "Natural Hazards",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部政策文件",
+          "status": "ok",
+          "matched": 9,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "北京市政府转载国务院文件",
+          "status": "ok",
+          "matched": 6,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "生态环境部新闻发布",
+          "status": "ok",
+          "matched": 33,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "应急管理部通知公告",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "应急管理部新闻发布会",
+          "status": "warning",
+          "matched": 0,
+          "new": 0,
+          "note": "未匹配到相关条目；可能是页面结构变化或无相关内容"
+        },
+        {
+          "source": "国家发展改革委政策发布",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "水利部水利要闻（待验证）",
+          "status": "failed",
+          "matched": 0,
+          "new": 0,
+          "note": "<urlopen error [Errno 101] Network is unreachable>"
+        },
+        {
+          "source": "生态环境部中央有关文件",
+          "status": "ok",
+          "matched": 3,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MYD13Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MCD12Q1",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD11A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA GPM_3IMERGDF",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD10A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD16A2",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD17A2H",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA MOD09A1",
+          "status": "ok",
+          "matched": 2,
+          "new": 0,
+          "note": ""
+        },
+        {
+          "source": "NASA SPL3SMP",
+          "status": "ok",
+          "matched": 1,
+          "new": 0,
+          "note": ""
+        }
+      ],
+      "new": 2
     }
   ],
   "latest": {
     "date": "2027-01-02",
-    "checked_at": "2027-01-01T17:39:22+00:00",
+    "checked_at": "2027-01-02T01:58:49+00:00",
     "sources": [
       {
         "source": "Nature",
@@ -86503,14 +86862,14 @@
       {
         "source": "Hydrology and Earth System Sciences",
         "status": "ok",
-        "matched": 8,
+        "matched": 7,
         "new": 0,
         "note": ""
       },
       {
         "source": "Environmental Research Letters",
         "status": "ok",
-        "matched": 33,
+        "matched": 32,
         "new": 0,
         "note": ""
       },
@@ -86532,7 +86891,7 @@
         "source": "Global Environmental Change",
         "status": "ok",
         "matched": 7,
-        "new": 2,
+        "new": 0,
         "note": ""
       },
       {
@@ -86544,22 +86903,22 @@
       },
       {
         "source": "Nature Communications",
-        "status": "warning",
-        "matched": 64,
+        "status": "ok",
+        "matched": 65,
         "new": 0,
-        "note": "已扫描1200条，达到本轮分页上限或来源结果不完整"
+        "note": ""
       },
       {
         "source": "Science Advances",
         "status": "ok",
-        "matched": 9,
-        "new": 0,
+        "matched": 11,
+        "new": 2,
         "note": ""
       },
       {
         "source": "PNAS",
         "status": "ok",
-        "matched": 18,
+        "matched": 17,
         "new": 0,
         "note": ""
       },
@@ -86573,8 +86932,8 @@
       {
         "source": "Environmental Science & Technology",
         "status": "ok",
-        "matched": 25,
-        "new": 1,
+        "matched": 24,
+        "new": 0,
         "note": ""
       },
       {
@@ -86587,7 +86946,7 @@
       {
         "source": "Earth System Science Data",
         "status": "ok",
-        "matched": 5,
+        "matched": 3,
         "new": 0,
         "note": ""
       },
@@ -86732,7 +87091,7 @@
         "note": ""
       }
     ],
-    "new": 3
+    "new": 2
   },
   "method": "题名关键词筛选和规则相关性评分（不是学术质量评分）；非AI导读；日期与来源范围见元数据。"
 }
